@@ -823,9 +823,9 @@
       "note": "No such address - corrected to hire@fiveq.com"
     }
   ],
-  "totalDraftsToday": 6,
+  "totalDraftsToday": 0,
   "companiesScanned": 770,
-  "lastScanDate": "2026-11-27",
+  "lastScanDate": "2026-11-29",
   "failedScans": [
     {
       "company": "FullStack",
@@ -5883,6 +5883,41 @@
       "role": "Computer Science/Coding Entrepreneur Internship",
       "reason": "$3-5/hr \u2014 below minimum wage \u2014 skip",
       "date": "2026-11-28"
+    },
+    {
+      "jobId": "JOBSEARCH_103901",
+      "company": "Asymmetrica Investments AG",
+      "role": "Software Engineering Intern",
+      "reason": "Duplicate listing - already matched as JOBSEARCH_103428",
+      "date": "2026-11-29"
+    },
+    {
+      "jobId": "JOBSEARCH_103902",
+      "company": "TalentGrid",
+      "role": "AI Native Analyst Intern (Summer 2027)",
+      "reason": "Graduation date requirement Dec 2027 - Aug 2028; Ruslan graduates 2030 \u2014 not eligible",
+      "date": "2026-11-29"
+    },
+    {
+      "jobId": "JOBSEARCH_103903",
+      "company": "Shaw Industries",
+      "role": "Information Technology Internship/Co-op Summer 2027",
+      "reason": "Not remote \u2014 Dalton, GA only",
+      "date": "2026-11-29"
+    },
+    {
+      "jobId": "JOBSEARCH_103904",
+      "company": "DUPR",
+      "role": "Social Media and Video Editing Intern",
+      "reason": "Social media/video editing \u2014 not engineering",
+      "date": "2026-11-29"
+    },
+    {
+      "jobId": "JOBSEARCH_103905",
+      "company": "SWCA Environmental Consultants",
+      "role": "Environmental Planning Intern",
+      "reason": "Environmental planning \u2014 not CS/engineering",
+      "date": "2026-11-29"
     }
   ]
 }
