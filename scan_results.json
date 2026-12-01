@@ -825,7 +825,7 @@
   ],
   "totalDraftsToday": 0,
   "companiesScanned": 770,
-  "lastScanDate": "2026-11-29",
+  "lastScanDate": "2026-12-01",
   "failedScans": [
     {
       "company": "FullStack",
@@ -5918,6 +5918,118 @@
       "role": "Environmental Planning Intern",
       "reason": "Environmental planning \u2014 not CS/engineering",
       "date": "2026-11-29"
+    },
+    {
+      "jobId": "JOBSEARCH_103997",
+      "company": "Asymmetrica Investments AG",
+      "role": "Software Engineering Intern",
+      "reason": "Re-appearance \u2014 already matched/reviewed (103428, 103483, etc.)",
+      "date": "2026-12-01"
+    },
+    {
+      "jobId": "JOBSEARCH_103998",
+      "company": "Asymmetrica Investments AG",
+      "role": "Software Engineering Intern",
+      "reason": "Re-appearance \u2014 duplicate of 103997, same posting again",
+      "date": "2026-12-01"
+    },
+    {
+      "jobId": "JOBSEARCH_103999",
+      "company": "Thrivent",
+      "role": "Associate Software Engineer - Junior Intern Summer 2027",
+      "reason": "Requires US work authorization, no sponsorship, Brainerd MN",
+      "date": "2026-12-01"
+    },
+    {
+      "jobId": "JOBSEARCH_104000",
+      "company": "youbloom",
+      "role": "React Developer Intern",
+      "reason": "Re-appearance \u2014 already reviewed multiple times",
+      "date": "2026-12-01"
+    },
+    {
+      "jobId": "JOBSEARCH_104001",
+      "company": "Constructive Dialogue Institute",
+      "role": "Software Engineer (Early Career)",
+      "reason": "Full-time only, New York NY on-site, not internship",
+      "date": "2026-12-01"
+    },
+    {
+      "jobId": "JOBSEARCH_104002",
+      "company": "Automated Health Systems",
+      "role": "Junior Software Developer",
+      "reason": "Full-time only, Pittsburgh PA on-site",
+      "date": "2026-12-01"
+    },
+    {
+      "jobId": "JOBSEARCH_104003",
+      "company": "Krexio AI",
+      "role": "Software Developer (Partnerships/Project-Based)",
+      "reason": "Revenue-sharing partnership scheme, US-based requirement, no guaranteed pay",
+      "date": "2026-12-01"
+    },
+    {
+      "jobId": "JOBSEARCH_104004",
+      "company": "PULSARA",
+      "role": "Junior Software Engineer - Mobile",
+      "reason": "Mobile focus (not web stack), Bozeman MT on-site",
+      "date": "2026-12-01"
+    },
+    {
+      "jobId": "JOBSEARCH_104005",
+      "company": "SDVI",
+      "role": "Backend Software Engineer, Early Career",
+      "reason": "Full-time senior comp, Sunnyvale CA, not intern",
+      "date": "2026-12-01"
+    },
+    {
+      "jobId": "JOBSEARCH_104006",
+      "company": "JCMindlab LLC / Zika Software",
+      "role": "Software Developer Co-Founder",
+      "reason": "Equity-only co-founder role, no guaranteed salary, US preferred",
+      "date": "2026-12-01"
+    },
+    {
+      "jobId": "JOBSEARCH_104007",
+      "company": "Hinted",
+      "role": "JavaScript Developer (mid)",
+      "reason": "Mid-level only, old posting (Feb 2026)",
+      "date": "2026-12-01"
+    },
+    {
+      "jobId": "JOBSEARCH_104008",
+      "company": "SiteCare",
+      "role": "WordPress Developer",
+      "reason": "WordPress only, not aligned to stack",
+      "date": "2026-12-01"
+    },
+    {
+      "jobId": "JOBSEARCH_104009",
+      "company": "POLYMATH",
+      "role": "Software Engineer",
+      "reason": "Senior comp ($145k-$198k), old posting, SF on-site",
+      "date": "2026-12-01"
+    },
+    {
+      "jobId": "JOBSEARCH_104010",
+      "company": "Lazer Logistics",
+      "role": "Full Stack Developer - Remote",
+      "reason": "Full-time senior comp ($95k-$105k), not intern",
+      "date": "2026-12-01"
+    },
+    {
+      "jobId": "JOBSEARCH_104011",
+      "company": "Qualcomm",
+      "role": "FY27 Intern - AI Software Systems Co-op - Canada",
+      "reason": "On-site Toronto, Canada \u2014 Ruslan based in Uzbekistan starting Minerva Aug 2026",
+      "date": "2026-12-01"
+    },
+    {
+      "jobId": "JOBSEARCH_104012",
+      "company": "Thrivent",
+      "role": "Associate Software Engineer - Junior Intern Summer 2027",
+      "reason": "Re-appearance of 103999, US work auth required",
+      "date": "2026-12-01"
     }
   ]
 }
