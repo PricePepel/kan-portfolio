@@ -825,7 +825,7 @@
   ],
   "totalDraftsToday": 0,
   "companiesScanned": 770,
-  "lastScanDate": "2026-12-01",
+  "lastScanDate": "2026-12-02",
   "failedScans": [
     {
       "company": "FullStack",
@@ -6030,6 +6030,20 @@
       "role": "Associate Software Engineer - Junior Intern Summer 2027",
       "reason": "Re-appearance of 103999, US work auth required",
       "date": "2026-12-01"
+    },
+    {
+      "jobId": "JOBSEARCH_104055",
+      "company": "Asymmetrica Investments AG",
+      "role": "Software Engineering Intern",
+      "reason": "Re-appearance (10+ reposts) \u2014 already in pipeline as matched",
+      "date": "2026-12-02"
+    },
+    {
+      "jobId": "JOBSEARCH_104056",
+      "company": "Flo Labs R&D",
+      "role": "Sports Science & HealthTech Intern",
+      "reason": "Stack mismatch \u2014 sports science role, not software engineering",
+      "date": "2026-12-02"
     }
   ]
 }
