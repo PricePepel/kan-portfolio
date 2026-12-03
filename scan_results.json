@@ -825,7 +825,7 @@
   ],
   "totalDraftsToday": 0,
   "companiesScanned": 770,
-  "lastScanDate": "2026-12-02",
+  "lastScanDate": "2026-12-03",
   "failedScans": [
     {
       "company": "FullStack",
@@ -6044,6 +6044,41 @@
       "role": "Sports Science & HealthTech Intern",
       "reason": "Stack mismatch \u2014 sports science role, not software engineering",
       "date": "2026-12-02"
+    },
+    {
+      "jobId": "JOBSEARCH_104099",
+      "company": "Thrivent",
+      "role": "Associate Software Engineer - Junior Intern Summer 2027",
+      "decision": "skip",
+      "reason": "Not remote/requires US residency, grad date mismatch (requires Dec 2027-May 2028 grad), no work sponsorship"
+    },
+    {
+      "jobId": "JOBSEARCH_104100",
+      "company": "Prosper Group Consultancy, LLC",
+      "role": "Web Developer Intern",
+      "decision": "skip",
+      "reason": "NJIT-specific role (requires NJIT student), WordPress focus - stack mismatch"
+    },
+    {
+      "jobId": "JOBSEARCH_104101",
+      "company": "youbloom",
+      "role": "Laravel Developer Intern",
+      "decision": "skip",
+      "reason": "PHP/Laravel stack mismatch, repeat posting (10+ prior reviews)"
+    },
+    {
+      "jobId": "JOBSEARCH_104102",
+      "company": "Connecting Scholars",
+      "role": "UI/UX Developer Internship",
+      "decision": "skip",
+      "reason": "Compensation $1/year (unpaid), repeat posting"
+    },
+    {
+      "jobId": "JOBSEARCH_104103",
+      "company": "Spanglish Events",
+      "role": "AI & Web Development Intern (Remote or Medellin)",
+      "decision": "skip",
+      "reason": "Already in matched pipeline as JOBSEARCH_103848"
     }
   ]
 }
