@@ -825,7 +825,7 @@
   ],
   "totalDraftsToday": 0,
   "companiesScanned": 770,
-  "lastScanDate": "2026-12-03",
+  "lastScanDate": "2026-12-04",
   "failedScans": [
     {
       "company": "FullStack",
@@ -6079,6 +6079,13 @@
       "role": "AI & Web Development Intern (Remote or Medellin)",
       "decision": "skip",
       "reason": "Already in matched pipeline as JOBSEARCH_103848"
+    },
+    {
+      "jobId": "JOBSEARCH_104150",
+      "company": "Asymmetrica Investments AG",
+      "role": "Software Engineering Intern",
+      "decision": "skip",
+      "reason": "Duplicate company already in matched pipeline (JOBSEARCH_103428)"
     }
   ]
 }
