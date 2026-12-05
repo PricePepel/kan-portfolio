@@ -825,7 +825,7 @@
   ],
   "totalDraftsToday": 0,
   "companiesScanned": 770,
-  "lastScanDate": "2026-12-04",
+  "lastScanDate": "2026-12-05",
   "failedScans": [
     {
       "company": "FullStack",
@@ -6086,6 +6086,94 @@
       "role": "Software Engineering Intern",
       "decision": "skip",
       "reason": "Duplicate company already in matched pipeline (JOBSEARCH_103428)"
+    },
+    {
+      "jobId": "JOBSEARCH_104197",
+      "company": "EBRC",
+      "role": "Internship at Biogen",
+      "decision": "skip",
+      "reason": "Same Biogen biotech internship as JOBSEARCH_103853 \u2014 not CS/engineering (re-appearance)",
+      "date": "2026-12-05"
+    },
+    {
+      "jobId": "JOBSEARCH_104198",
+      "company": "Asymmetrica Investments AG",
+      "role": "Software Engineering Intern",
+      "decision": "skip",
+      "reason": "Duplicate listing \u2014 already in matched pipeline (JOBSEARCH_103428, 10+ reposts)",
+      "date": "2026-12-05"
+    },
+    {
+      "jobId": "JOBSEARCH_104199",
+      "company": "Thrivent",
+      "role": "Associate Software Engineer - Junior Intern Summer 2027",
+      "decision": "skip",
+      "reason": "Re-appearance \u2014 requires US work auth/no sponsorship, Brainerd MN on-site (reviewed 103999, 104012, 104099)",
+      "date": "2026-12-05"
+    },
+    {
+      "jobId": "JOBSEARCH_104200",
+      "company": "DLH",
+      "role": "AI & Technology Support Intern (Job 1552)",
+      "decision": "skip",
+      "reason": "Federal contractor supporting national security programs \u2014 effectively requires US work authorization; Silver Spring MD (despite #LI-REMOTE tag). No explicit citizenship requirement stated but federal context makes it unsuitable.",
+      "date": "2026-12-05"
+    },
+    {
+      "jobId": "JOBSEARCH_104201",
+      "company": "Parsons",
+      "role": "Computer Engineering - Intern (Spring 2027)",
+      "decision": "skip",
+      "reason": "Explicitly requires US Citizenship + ability to obtain DoD security clearance \u2014 military targeting/defense system (J-TES). Not eligible.",
+      "date": "2026-12-05"
+    },
+    {
+      "jobId": "JOBSEARCH_104202",
+      "company": "Carlisle Construction Materials",
+      "role": "Marketing Intern - AI Content Strategy/Operations",
+      "decision": "skip",
+      "reason": "Marketing/content role, not software engineering \u2014 Carlisle PA on-site",
+      "date": "2026-12-05"
+    },
+    {
+      "jobId": "JOBSEARCH_104203",
+      "company": "EBRC",
+      "role": "Internship at Biogen",
+      "decision": "skip",
+      "reason": "Duplicate of JOBSEARCH_104197 / 103853 \u2014 biotech, not CS",
+      "date": "2026-12-05"
+    },
+    {
+      "jobId": "JOBSEARCH_104204",
+      "company": "Thrivent",
+      "role": "Associate Software Engineer - Junior Intern Summer 2027",
+      "decision": "skip",
+      "reason": "Duplicate of JOBSEARCH_104199 \u2014 already reviewed (103999, 104012, etc.)",
+      "date": "2026-12-05"
+    },
+    {
+      "jobId": "JOBSEARCH_104205",
+      "company": "Parsons",
+      "role": "Computer Engineering - Intern (Spring 2027)",
+      "decision": "skip",
+      "reason": "Duplicate of JOBSEARCH_104201 \u2014 requires US citizenship + DoD clearance",
+      "date": "2026-12-05"
+    },
+    {
+      "jobId": "JOBSEARCH_104206",
+      "company": "Flo Labs R&D",
+      "role": "Sports Science & HealthTech Intern",
+      "decision": "skip",
+      "reason": "Re-appearance \u2014 sports science, not software engineering (reviewed 103852, 104056)",
+      "date": "2026-12-05"
+    },
+    {
+      "jobId": "JOBSEARCH_104207",
+      "company": "EBRC",
+      "role": "Internship at Biogen",
+      "decision": "skip",
+      "reason": "Duplicate of JOBSEARCH_104197/104203 \u2014 biotech, not CS",
+      "date": "2026-12-05"
     }
   ]
 }
