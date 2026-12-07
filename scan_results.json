@@ -825,7 +825,7 @@
   ],
   "totalDraftsToday": 0,
   "companiesScanned": 770,
-  "lastScanDate": "2026-12-05",
+  "lastScanDate": "2026-12-07",
   "failedScans": [
     {
       "company": "FullStack",
@@ -6174,6 +6174,22 @@
       "decision": "skip",
       "reason": "Duplicate of JOBSEARCH_104197/104203 \u2014 biotech, not CS",
       "date": "2026-12-05"
+    },
+    {
+      "jobId": "JOBSEARCH_104303",
+      "company": "Asymmetrica Investments AG",
+      "role": "Software Engineering Intern",
+      "decision": "skip",
+      "reason": "Duplicate \u2014 already in matched pipeline (JOBSEARCH_103428, 15+ reposts)",
+      "date": "2026-12-07"
+    },
+    {
+      "jobId": "JOBSEARCH_104304",
+      "company": "EBRC",
+      "role": "Internship at Biogen",
+      "decision": "skip",
+      "reason": "Biotech/bioinformatics internship \u2014 not CS/software engineering (Emeryville CA on-site)",
+      "date": "2026-12-07"
     }
   ]
 }
