@@ -450,6 +450,48 @@
         "Codex"
       ],
       "notes": "AI-native stack match. Direct founder access. Apply via Google Form."
+    },
+    {
+      "company": "Chainguard",
+      "role": "General Internship Application",
+      "url": "https://boards.greenhouse.io/chainguard/jobs/4410540006",
+      "method": "web-form",
+      "ats": "greenhouse",
+      "category": "security",
+      "details": "Fully remote, general internship, well-funded security/supply-chain startup, strong Python/Go engineering culture",
+      "priority": "B",
+      "status": "ready_to_apply",
+      "draft": "applications/chainguard-general-intern.md",
+      "source": "ziprecruiter",
+      "dateFound": "2026-12-08"
+    },
+    {
+      "company": "ShopBack",
+      "role": "Software Engineer Intern",
+      "url": "https://www.ziprecruiter.com/jobs-search?search=shopback+software+engineer+intern",
+      "method": "web-form",
+      "ats": "ziprecruiter",
+      "category": "fintech",
+      "details": "San Francisco / remote, $44k-$61.5k, e-commerce rewards platform, React/TypeScript stack, matches Stripe/payments experience",
+      "priority": "B",
+      "status": "ready_to_apply",
+      "draft": "applications/shopback-software-engineer-intern.md",
+      "source": "ziprecruiter",
+      "dateFound": "2026-12-08"
+    },
+    {
+      "company": "Datacor",
+      "role": "Summer 2027 Technical Internship Program",
+      "url": "https://job-boards.greenhouse.io/datacor/jobs/5242359007",
+      "method": "web-form",
+      "ats": "greenhouse",
+      "category": "erp",
+      "details": "Remote, Summer 2027, ERP/process manufacturing software, React/TypeScript frontend, Greenhouse ATS",
+      "priority": "C",
+      "status": "ready_to_apply",
+      "draft": "applications/datacor-summer2027-technical-intern.md",
+      "source": "ziprecruiter",
+      "dateFound": "2026-12-08"
     }
   ],
   "emailContacts": [
@@ -823,9 +865,9 @@
       "note": "No such address - corrected to hire@fiveq.com"
     }
   ],
-  "totalDraftsToday": 0,
+  "totalDraftsToday": 3,
   "companiesScanned": 770,
-  "lastScanDate": "2026-12-07",
+  "lastScanDate": "2026-12-08",
   "failedScans": [
     {
       "company": "FullStack",
@@ -6190,6 +6232,78 @@
       "decision": "skip",
       "reason": "Biotech/bioinformatics internship \u2014 not CS/software engineering (Emeryville CA on-site)",
       "date": "2026-12-07"
+    },
+    {
+      "jobId": "ZR_SWMDsHf2HUsma2Cb_VNVig",
+      "company": "Datacor",
+      "role": "Summer 2027 Technical Internship Program",
+      "decision": "match",
+      "reason": "Remote, Greenhouse ATS, Summer 2027 timing, ERP software with React/TS frontend \u2014 added to matched",
+      "date": "2026-12-08",
+      "source": "ziprecruiter"
+    },
+    {
+      "jobId": "ZR_hUj2a207faF5sXRaa-ayng",
+      "company": "Chainguard",
+      "role": "General Internship Application",
+      "decision": "match",
+      "reason": "Remote, Greenhouse, well-funded security startup, general internship pool \u2014 added to matched",
+      "date": "2026-12-08",
+      "source": "ziprecruiter"
+    },
+    {
+      "jobId": "ZR_TJG1f3dYWubMa3dMZnN8qg",
+      "company": "ShopBack",
+      "role": "Software Engineer Intern",
+      "decision": "match",
+      "reason": "Remote (SF-based), $44k-$61.5k, e-commerce SWE intern, React/payments alignment \u2014 added to matched",
+      "date": "2026-12-08",
+      "source": "ziprecruiter"
+    },
+    {
+      "jobId": "ZR_wddjuZWr4ee_Aa9vj7JEVA",
+      "company": "Wurl",
+      "role": "Data Engineering Intern (Remote)",
+      "decision": "skip",
+      "reason": "Data engineering focus (Spark/Databricks), not matching primary stack (React/FastAPI/TypeScript), Greenhouse link 18 days old",
+      "date": "2026-12-08",
+      "source": "ziprecruiter"
+    },
+    {
+      "jobId": "ZR_-e92YRrErb1dtKopy1zTYA",
+      "company": "Binary App Dev",
+      "role": "Internship: Full-Stack Developer",
+      "decision": "skip",
+      "reason": "Suspicious $120k-$167k intern salary, unknown company, Trakstar ATS \u2014 likely unreliable listing",
+      "date": "2026-12-08",
+      "source": "ziprecruiter"
+    },
+    {
+      "jobId": "ZR_7H72GZMeYWX3aFWFtsu8vQ",
+      "company": "Blinqlabs",
+      "role": "Java Web Development Intern",
+      "decision": "skip",
+      "reason": "Java stack, not matching TypeScript/React/Python skills",
+      "date": "2026-12-08",
+      "source": "ziprecruiter"
+    },
+    {
+      "jobId": "ZR_qr0zXUxz3Fe6NfM1ufT-Xg",
+      "company": "NuvoAir",
+      "role": "Clinical Operations Intern",
+      "decision": "skip",
+      "reason": "Clinical operations, not software engineering",
+      "date": "2026-12-08",
+      "source": "ziprecruiter"
+    },
+    {
+      "jobId": "ZR_f0I-e8TGVL5hCkebEpYYug",
+      "company": "Keeper Security",
+      "role": "Communications Intern",
+      "decision": "skip",
+      "reason": "Communications/marketing intern, not engineering",
+      "date": "2026-12-08",
+      "source": "ziprecruiter"
     }
   ]
 }
