@@ -492,6 +492,63 @@
       "draft": "applications/datacor-summer2027-technical-intern.md",
       "source": "ziprecruiter",
       "dateFound": "2026-12-08"
+    },
+    {
+      "company": "Impiricus",
+      "role": "Intern",
+      "url": "https://boards.greenhouse.io/impiricus/jobs/5324077008",
+      "source": "ziprecruiter",
+      "jobId": "ZIPRECRUITER_impiricus_5324077008",
+      "date": "2026-12-09",
+      "draft": "applications/impiricus-intern.md",
+      "notes": "Healthcare AI, 1 day old, Greenhouse ATS, remote optional. $50k+. Strong AI/product match.",
+      "pay": "$50,000+/year",
+      "priority": "A"
+    },
+    {
+      "company": "Wurl",
+      "role": "Data Engineering Intern (Remote)",
+      "url": "https://job-boards.greenhouse.io/wurljobs/jobs/4731130006",
+      "source": "ziprecruiter",
+      "jobId": "ZIPRECRUITER_wurl_4731130006",
+      "date": "2026-12-09",
+      "draft": "applications/wurl-data-engineering-intern.md",
+      "notes": "CTV/streaming media data platform, Python/data pipelines, Greenhouse ATS, fully remote. $37-52k.",
+      "pay": "$37,000-$52,000/year"
+    },
+    {
+      "company": "BCM One",
+      "role": "AI Automation Intern",
+      "url": "https://bcmone.bamboohr.com/careers/628",
+      "source": "ziprecruiter",
+      "jobId": "ZIPRECRUITER_bcmone_628",
+      "date": "2026-12-09",
+      "draft": "applications/bcmone-ai-automation-intern.md",
+      "notes": "Telecom/cloud connectivity + AI automation, BambooHR ATS, remote optional. $28.5-38.5k.",
+      "pay": "$28,500-$38,500/year"
+    },
+    {
+      "company": "Hyperion Materials & Technologies",
+      "role": "AI Intern",
+      "url": "https://careers.hyperionmt.com/job/Dublin-AI-Intern-OH-43017/137696215/",
+      "source": "ziprecruiter",
+      "jobId": "ZIPRECRUITER_hyperion_137696215",
+      "date": "2026-12-09",
+      "draft": "applications/hyperion-materials-ai-intern.md",
+      "notes": "Advanced materials/manufacturing AI, remote, $29-38.5k. Less direct tech match but AI role.",
+      "pay": "$29,000-$38,500/year"
+    },
+    {
+      "company": "Thrivent",
+      "role": "Associate Software Engineer - Junior Intern Summer 2027",
+      "url": "https://to.indeed.com/aacghyjjdllm",
+      "source": "indeed",
+      "jobId": "JOBSEARCH_104400",
+      "date": "2026-12-09",
+      "draft": "applications/thrivent-associate-swe-intern-summer2027.md",
+      "notes": "Fortune 500 finserv, $25-28/hr, remote (US residency required). ELIGIBILITY CONCERN: requires US work auth without sponsorship - manual review needed.",
+      "pay": "$25-$28/hour",
+      "eligibilityNote": "Requires US work authorization without sponsorship - check F-1 OPT/CPT eligibility"
     }
   ],
   "emailContacts": [
@@ -865,9 +922,9 @@
       "note": "No such address - corrected to hire@fiveq.com"
     }
   ],
-  "totalDraftsToday": 3,
+  "totalDraftsToday": 5,
   "companiesScanned": 770,
-  "lastScanDate": "2026-12-08",
+  "lastScanDate": "2026-12-09",
   "failedScans": [
     {
       "company": "FullStack",
