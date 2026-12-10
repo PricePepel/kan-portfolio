@@ -549,6 +549,28 @@
       "notes": "Fortune 500 finserv, $25-28/hr, remote (US residency required). ELIGIBILITY CONCERN: requires US work auth without sponsorship - manual review needed.",
       "pay": "$25-$28/hour",
       "eligibilityNote": "Requires US work authorization without sponsorship - check F-1 OPT/CPT eligibility"
+    },
+    {
+      "company": "Palantir",
+      "role": "Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
+      "source": "ziprecruiter",
+      "url": "https://job-boards.greenhouse.io/palantir",
+      "date": "2026-12-10",
+      "draft": "applications/palantir-fdse-intern-commercial.md",
+      "pay": "$73,760\u2013$131,240/yr",
+      "notes": "Very high prestige FDSE internship \u2014 web form apply via Greenhouse. 3 days old.",
+      "priority": "A+"
+    },
+    {
+      "company": "Snorkel AI",
+      "role": "Research Internship - Human AI Systems",
+      "source": "ziprecruiter",
+      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
+      "date": "2026-12-10",
+      "draft": "applications/snorkel-ai-human-ai-systems-intern.md",
+      "pay": "$62,400\u2013$108,360/yr",
+      "notes": "AI research internship \u2014 perfect match for samanTA human-AI interaction work. Apply via Greenhouse.",
+      "priority": "A"
     }
   ],
   "emailContacts": [
