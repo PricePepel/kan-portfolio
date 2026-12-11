@@ -571,6 +571,28 @@
       "pay": "$62,400\u2013$108,360/yr",
       "notes": "AI research internship \u2014 perfect match for samanTA human-AI interaction work. Apply via Greenhouse.",
       "priority": "A"
+    },
+    {
+      "company": "Rescale",
+      "role": "Intern, Software Engineer, AI",
+      "source": "ziprecruiter",
+      "url": "https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912",
+      "date": "2026-12-11",
+      "draft": "applications/rescale-software-engineer-ai-intern.md",
+      "pay": "$44,000-$61,500/year",
+      "notes": "AI + software engineering intern. Ashby ATS, remote, 6 days old. Strong match: FastAPI/Python/AI background.",
+      "priority": "A"
+    },
+    {
+      "company": "Lockheed Martin",
+      "role": "AI Intern",
+      "source": "ziprecruiter",
+      "url": "https://lockheedmartin.eightfold.ai/careers?pid=996477761573",
+      "date": "2026-12-11",
+      "draft": "applications/lockheed-martin-ai-intern.md",
+      "pay": "$67,020-$77,420/year",
+      "notes": "Defense AI intern \u2014 VERIFY citizenship/clearance requirements before applying. Highest-paying role in pipeline.",
+      "priority": "B-clearance-check"
     }
   ],
   "emailContacts": [
@@ -944,9 +966,9 @@
       "note": "No such address - corrected to hire@fiveq.com"
     }
   ],
-  "totalDraftsToday": 5,
+  "totalDraftsToday": 2,
   "companiesScanned": 770,
-  "lastScanDate": "2026-12-09",
+  "lastScanDate": "2026-12-11",
   "failedScans": [
     {
       "company": "FullStack",
@@ -6383,6 +6405,76 @@
       "reason": "Communications/marketing intern, not engineering",
       "date": "2026-12-08",
       "source": "ziprecruiter"
+    },
+    {
+      "company": "Rescale",
+      "title": "Intern, Software Engineer, AI",
+      "date": "2026-12-11",
+      "source": "ziprecruiter",
+      "action": "drafted"
+    },
+    {
+      "company": "Lockheed Martin",
+      "title": "AI Intern",
+      "date": "2026-12-11",
+      "source": "ziprecruiter",
+      "action": "drafted-clearance-flag"
+    },
+    {
+      "company": "BioMarin",
+      "title": "Intern, Data Management Science",
+      "date": "2026-12-11",
+      "source": "ziprecruiter",
+      "action": "skipped-pharma"
+    },
+    {
+      "company": "NuvoAir",
+      "title": "Clinical Operations Intern",
+      "date": "2026-12-11",
+      "source": "ziprecruiter",
+      "action": "skipped-clinical"
+    },
+    {
+      "company": "Intradiem",
+      "title": "Marketing Intern",
+      "date": "2026-12-11",
+      "source": "ziprecruiter",
+      "action": "skipped-marketing"
+    },
+    {
+      "company": "Power Digital",
+      "title": "B2B Copywriting Intern",
+      "date": "2026-12-11",
+      "source": "ziprecruiter",
+      "action": "skipped-copywriting"
+    },
+    {
+      "company": "Nvidia",
+      "title": "Media and Entertainment Product Marketing Intern",
+      "date": "2026-12-11",
+      "source": "ziprecruiter",
+      "action": "skipped-marketing"
+    },
+    {
+      "company": "Bristol-Myers Squibb",
+      "title": "Data Science Intern - Pharmacometric Programming",
+      "date": "2026-12-11",
+      "source": "ziprecruiter",
+      "action": "skipped-pharma"
+    },
+    {
+      "company": "TruSummit Solutions",
+      "title": "Business Technology Consulting Internship",
+      "date": "2026-12-11",
+      "source": "ziprecruiter",
+      "action": "skipped-consulting"
+    },
+    {
+      "company": "Businessolver",
+      "title": "Product Manager Internship",
+      "date": "2026-12-11",
+      "source": "ziprecruiter",
+      "action": "skipped-pm-accounting"
     }
   ]
 }
