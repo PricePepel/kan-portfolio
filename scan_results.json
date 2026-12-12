@@ -966,9 +966,9 @@
       "note": "No such address - corrected to hire@fiveq.com"
     }
   ],
-  "totalDraftsToday": 2,
+  "totalDraftsToday": 0,
   "companiesScanned": 770,
-  "lastScanDate": "2026-12-11",
+  "lastScanDate": "2026-12-12",
   "failedScans": [
     {
       "company": "FullStack",
@@ -6475,6 +6475,13 @@
       "date": "2026-12-11",
       "source": "ziprecruiter",
       "action": "skipped-pm-accounting"
+    },
+    {
+      "company": "Science Applications International Corporation",
+      "title": "Aerospace Engineering Intern",
+      "date": "2026-12-12",
+      "source": "ziprecruiter",
+      "action": "skipped-aerospace-not-relevant"
     }
   ]
 }
