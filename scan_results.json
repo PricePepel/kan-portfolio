@@ -593,6 +593,18 @@
       "pay": "$67,020-$77,420/year",
       "notes": "Defense AI intern \u2014 VERIFY citizenship/clearance requirements before applying. Highest-paying role in pipeline.",
       "priority": "B-clearance-check"
+    },
+    {
+      "company": "Layer5",
+      "role": "Software Engineer Internship",
+      "source": "indeed",
+      "jobId": "JOBSEARCH_104602",
+      "url": "https://to.indeed.com/aakh69ny7xzp",
+      "date": "2026-12-13",
+      "email": "jobs@layer5.io",
+      "draft": "applications/layer5-software-engineer-intern.md",
+      "gmailDraftId": "r7601058464794041786",
+      "notes": "Cloud-native/open-source infra, React+Golang, remote, Austin HQ, jobs@layer5.io extracted from job listing"
     }
   ],
   "emailContacts": [
@@ -968,7 +980,7 @@
   ],
   "totalDraftsToday": 0,
   "companiesScanned": 770,
-  "lastScanDate": "2026-12-12",
+  "lastScanDate": "2026-12-13",
   "failedScans": [
     {
       "company": "FullStack",
@@ -6482,6 +6494,51 @@
       "date": "2026-12-12",
       "source": "ziprecruiter",
       "action": "skipped-aerospace-not-relevant"
+    },
+    {
+      "jobId": "JOBSEARCH_104602",
+      "company": "Layer5",
+      "title": "Software Engineer Internship",
+      "date": "2026-12-13",
+      "source": "indeed",
+      "action": "drafted",
+      "email": "jobs@layer5.io"
+    },
+    {
+      "jobId": "JOBSEARCH_104606",
+      "company": "VT Industries Inc.",
+      "title": "Software QA Intern",
+      "date": "2026-12-13",
+      "source": "indeed",
+      "action": "skipped-onsite-qa",
+      "reason": "Holstein IA on-site, QA role not matching engineering focus, suspicious salary range"
+    },
+    {
+      "jobId": "JOBSEARCH_104607",
+      "company": "youbloom",
+      "title": "Laravel Developer Intern",
+      "date": "2026-12-13",
+      "source": "indeed",
+      "action": "skipped-php-stack",
+      "reason": "PHP/Laravel stack, not matching TypeScript/React/Python skills"
+    },
+    {
+      "jobId": "JOBSEARCH_104597",
+      "company": "Asymmetrica Investments AG",
+      "title": "Software Engineering Intern",
+      "date": "2026-12-13",
+      "source": "indeed",
+      "action": "skipped-duplicate",
+      "reason": "Duplicate of previously drafted Asymmetrica position"
+    },
+    {
+      "jobId": "JOBSEARCH_104598",
+      "company": "Asymmetrica Investments AG",
+      "title": "Software Engineering Intern",
+      "date": "2026-12-13",
+      "source": "indeed",
+      "action": "skipped-duplicate",
+      "reason": "Duplicate of previously drafted Asymmetrica position"
     }
   ]
 }
