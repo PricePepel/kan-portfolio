@@ -980,7 +980,7 @@
   ],
   "totalDraftsToday": 0,
   "companiesScanned": 770,
-  "lastScanDate": "2026-12-13",
+  "lastScanDate": "2026-12-14",
   "failedScans": [
     {
       "company": "FullStack",
@@ -6539,6 +6539,87 @@
       "source": "indeed",
       "action": "skipped-duplicate",
       "reason": "Duplicate of previously drafted Asymmetrica position"
+    },
+    {
+      "jobId": "JOBSEARCH_104658",
+      "company": "Asymmetrica Investments AG",
+      "role": "Software Engineering Intern",
+      "date": "2026-12-14",
+      "source": "indeed",
+      "decision": "skip",
+      "reason": "Duplicate listing \u2014 already in matched pipeline (JOBSEARCH_103428, 15+ reposts)"
+    },
+    {
+      "jobId": "ZR_GQN-s-qcF5NdxIP6TlQFSg",
+      "company": "Veeam Software",
+      "role": "Customer Experience Intern - Summer 2027",
+      "date": "2026-12-14",
+      "source": "ziprecruiter",
+      "decision": "skip",
+      "reason": "Customer experience, not software engineering \u2014 Greenhouse ATS, 2 days old but wrong role type"
+    },
+    {
+      "jobId": "ZR_hwtXjI_37rlCoo_J1_s67w",
+      "company": "BioMarin Pharmaceutical",
+      "role": "Intern, Data Management Science",
+      "date": "2026-12-14",
+      "source": "ziprecruiter",
+      "decision": "skip",
+      "reason": "Pharmaceutical/biotech data management \u2014 not engineering"
+    },
+    {
+      "jobId": "ZR_SJRNX7CDjjYGXL8xEOnoaw",
+      "company": "Democratic Governors Association",
+      "role": "Spring 2027 Compliance Internship",
+      "date": "2026-12-14",
+      "source": "ziprecruiter",
+      "decision": "skip",
+      "reason": "Compliance/political organization \u2014 not software engineering"
+    },
+    {
+      "jobId": "ZR_libsT9BPm_Ef_57mvCo-TA",
+      "company": "Tenneco",
+      "role": "AI Hub Content & Community Intern",
+      "date": "2026-12-14",
+      "source": "ziprecruiter",
+      "decision": "skip",
+      "reason": "Content and community management, not engineering \u2014 Northville MI"
+    },
+    {
+      "jobId": "ZR_Napv7s9DVOc65yk-rQ9QsA",
+      "company": "NetApp",
+      "role": "Intern - Data Analyst",
+      "date": "2026-12-14",
+      "source": "ziprecruiter",
+      "decision": "skip",
+      "reason": "Data analyst focus (SQL/BI), not SWE/full-stack. Morrisville NC remote-optional."
+    },
+    {
+      "jobId": "ZR_az1myJERM9v6PGc4WpAMcw",
+      "company": "Modine Manufacturing",
+      "role": "Engineering/Program Management Intern",
+      "date": "2026-12-14",
+      "source": "ziprecruiter",
+      "decision": "skip",
+      "reason": "Manufacturing/mechanical engineering \u2014 wrong field"
+    },
+    {
+      "jobId": "ZR_WRnzAW3J3XXGmshaHkQGDw",
+      "company": "NextGen Federal Systems",
+      "role": "Recruiting / Business Support Internship - Remote",
+      "date": "2026-12-14",
+      "source": "ziprecruiter",
+      "decision": "skip",
+      "reason": "Recruiting/business support \u2014 not software engineering"
+    },
+    {
+      "jobId": "ZR_u_E-KV4rp6edifTGMxB4Xw",
+      "company": "Paylocity",
+      "role": "Solutions Consulting and Enablement Intern",
+      "date": "2026-12-14",
+      "source": "ziprecruiter",
+      "decision": "skip",
+      "reason": "Solutions consulting/enablement \u2014 not engineering focus"
     }
   ]
 }
