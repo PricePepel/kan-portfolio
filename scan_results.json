@@ -980,7 +980,7 @@
   ],
   "totalDraftsToday": 0,
   "companiesScanned": 770,
-  "lastScanDate": "2026-12-14",
+  "lastScanDate": "2026-12-15",
   "failedScans": [
     {
       "company": "FullStack",
@@ -6620,6 +6620,42 @@
       "source": "ziprecruiter",
       "decision": "skip",
       "reason": "Solutions consulting/enablement \u2014 not engineering focus"
+    },
+    {
+      "jobId": "INDEED_104708_DEC15",
+      "company": "Asymmetrica Investments AG",
+      "role": "Software Engineering Intern",
+      "date": "2026-12-15",
+      "source": "indeed",
+      "decision": "skip",
+      "reason": "15+ reposts of same listing \u2014 already tracked in pipeline from previous scans"
+    },
+    {
+      "jobId": "ZR_Yefi86Q7ULsoXuNNggOGNA",
+      "company": "Allen Institute Internships",
+      "role": "ASPIRE Data Intern - Brain Health",
+      "date": "2026-12-15",
+      "source": "ziprecruiter",
+      "decision": "skip",
+      "reason": "Neuroscience/bioinformatics research \u2014 not full-stack SWE. Seattle WA remote-optional."
+    },
+    {
+      "jobId": "ZR_YAL-49tmqTG7kQgmj6tYxA",
+      "company": "Bristol-Myers Squibb",
+      "role": "Summer Intern, Data Science - Pharmacometric Programming",
+      "date": "2026-12-15",
+      "source": "ziprecruiter",
+      "decision": "skip",
+      "reason": "Pharma/biotech data science with SAS/R \u2014 not SWE or AI-product focus"
+    },
+    {
+      "jobId": "ZR_SKBnI2MEEFFSaVGBKDDDlA",
+      "company": "Motorola Solutions",
+      "role": "Software Engineer Cybersecurity Services - 2027 Summer Internship",
+      "date": "2026-12-15",
+      "source": "ziprecruiter",
+      "decision": "skip",
+      "reason": "Cybersecurity/embedded systems focus \u2014 not aligned with React/Next.js/AI-product stack"
     }
   ]
 }
