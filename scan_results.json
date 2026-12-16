@@ -605,6 +605,17 @@
       "draft": "applications/layer5-software-engineer-intern.md",
       "gmailDraftId": "r7601058464794041786",
       "notes": "Cloud-native/open-source infra, React+Golang, remote, Austin HQ, jobs@layer5.io extracted from job listing"
+    },
+    {
+      "company": "Robocollective.AI",
+      "role": "AI & Robotics Innovation Intern",
+      "source": "indeed",
+      "jobId": "JOBSEARCH_104756",
+      "url": "https://to.indeed.com/aath8r7qdr4h",
+      "date": "2026-11-30",
+      "draft": "applications/robocollective-ai-robotics-innovation-intern.md",
+      "notes": "Remote AI/robotics startup \u2014 software dev track, Python/React/LLM, unpaid flexible schedule",
+      "status": "apply_via_indeed_no_email"
     }
   ],
   "emailContacts": [
@@ -980,7 +991,7 @@
   ],
   "totalDraftsToday": 0,
   "companiesScanned": 770,
-  "lastScanDate": "2026-12-15",
+  "lastScanDate": "2026-12-16",
   "failedScans": [
     {
       "company": "FullStack",
@@ -6656,6 +6667,55 @@
       "source": "ziprecruiter",
       "decision": "skip",
       "reason": "Cybersecurity/embedded systems focus \u2014 not aligned with React/Next.js/AI-product stack"
+    },
+    {
+      "jobId": "JOBSEARCH_104754",
+      "company": "Asymmetrica Investments AG",
+      "role": "Software Engineering Intern",
+      "reason": "Repost of JOBSEARCH_103428 \u2014 draft already exists",
+      "date": "2026-12-16"
+    },
+    {
+      "jobId": "JOBSEARCH_104755",
+      "company": "Asymmetrica Investments AG",
+      "role": "Software Engineering Intern",
+      "reason": "Duplicate repost of Asymmetrica \u2014 skip",
+      "date": "2026-12-16"
+    },
+    {
+      "jobId": "JOBSEARCH_104756",
+      "company": "Robocollective.AI",
+      "role": "AI & Robotics Innovation Intern",
+      "reason": "DRAFTED \u2014 remote AI/robotics, software dev track, Python/React/LLM skills match",
+      "date": "2026-12-16"
+    },
+    {
+      "jobId": "JOBSEARCH_104757",
+      "company": "Instacart",
+      "role": "Machine Learning Engineer PhD Intern",
+      "reason": "PhD required \u2014 not applicable",
+      "date": "2026-12-16"
+    },
+    {
+      "jobId": "JOBSEARCH_104758",
+      "company": "Instacart",
+      "role": "Machine Learning PhD Intern Economics",
+      "reason": "PhD required \u2014 not applicable",
+      "date": "2026-12-16"
+    },
+    {
+      "jobId": "JOBSEARCH_104759",
+      "company": "Flo Labs R&D",
+      "role": "Sports Science & HealthTech Intern",
+      "reason": "Sports science domain \u2014 wrong stack",
+      "date": "2026-12-16"
+    },
+    {
+      "jobId": "JOBSEARCH_104760",
+      "company": "EBRC (Biogen)",
+      "role": "Internship at Biogen",
+      "reason": "Biotech/pharma \u2014 not relevant",
+      "date": "2026-12-16"
     }
   ]
 }
