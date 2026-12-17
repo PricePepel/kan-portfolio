@@ -616,6 +616,18 @@
       "draft": "applications/robocollective-ai-robotics-innovation-intern.md",
       "notes": "Remote AI/robotics startup \u2014 software dev track, Python/React/LLM, unpaid flexible schedule",
       "status": "apply_via_indeed_no_email"
+    },
+    {
+      "company": "Aevius Labs",
+      "role": "Research Intern, Applied Clinical Intelligence",
+      "url": "https://to.indeed.com/aa887ysgp9qf",
+      "method": "indeed",
+      "ats": "indeed",
+      "category": "ai-ml",
+      "details": "Remote, $50-100/hr, Python ML research on clinical AI models, paid internship",
+      "priority": "B",
+      "status": "ready_to_apply",
+      "draft": "applications/aevius-labs-research-intern-applied-clinical-intelligence.md"
     }
   ],
   "emailContacts": [
@@ -991,7 +1003,7 @@
   ],
   "totalDraftsToday": 0,
   "companiesScanned": 770,
-  "lastScanDate": "2026-12-16",
+  "lastScanDate": "2026-12-17",
   "failedScans": [
     {
       "company": "FullStack",
@@ -6716,6 +6728,93 @@
       "role": "Internship at Biogen",
       "reason": "Biotech/pharma \u2014 not relevant",
       "date": "2026-12-16"
+    },
+    {
+      "jobId": "JOBSEARCH_104806",
+      "company": "Asymmetrica Investments AG",
+      "role": "Software Engineering Intern",
+      "reason": "Already have draft from previous scan",
+      "date": "2026-12-17"
+    },
+    {
+      "jobId": "JOBSEARCH_104807",
+      "company": "Asymmetrica Investments AG",
+      "role": "Software Engineering Intern",
+      "reason": "Duplicate of 104806",
+      "date": "2026-12-17"
+    },
+    {
+      "jobId": "JOBSEARCH_104808",
+      "company": "Robocollective.AI",
+      "role": "AI & Robotics Innovation Intern",
+      "reason": "Already drafted (104756)",
+      "date": "2026-12-17"
+    },
+    {
+      "jobId": "JOBSEARCH_104809",
+      "company": "Instacart",
+      "role": "Machine Learning Engineer PhD Intern",
+      "reason": "PhD required \u2014 not applicable",
+      "date": "2026-12-17"
+    },
+    {
+      "jobId": "JOBSEARCH_104810",
+      "company": "Lockheed Martin",
+      "role": "Data Engineer-Intern",
+      "reason": "Already have lockheed-martin-ai-intern.md draft",
+      "date": "2026-12-17"
+    },
+    {
+      "jobId": "JOBSEARCH_104811",
+      "company": "Instacart",
+      "role": "Machine Learning PhD Intern Economics",
+      "reason": "PhD required \u2014 not applicable",
+      "date": "2026-12-17"
+    },
+    {
+      "jobId": "JOBSEARCH_104812",
+      "company": "Aevius Labs",
+      "role": "Research Intern Applied Clinical Intelligence",
+      "reason": "DRAFTED \u2014 Python ML research, $50-100/hr",
+      "date": "2026-12-17",
+      "status": "drafted",
+      "draft": "applications/aevius-labs-research-intern-applied-clinical-intelligence.md",
+      "applyUrl": "https://to.indeed.com/aa887ysgp9qf"
+    },
+    {
+      "jobId": "JOBSEARCH_104813",
+      "company": "Flo Labs R&D",
+      "role": "Sports Science & HealthTech Intern",
+      "reason": "Already reviewed \u2014 wrong domain",
+      "date": "2026-12-17"
+    },
+    {
+      "jobId": "JOBSEARCH_104814",
+      "company": "EBRC (Biogen)",
+      "role": "Internship at Biogen",
+      "reason": "Already reviewed \u2014 biotech/pharma",
+      "date": "2026-12-17"
+    },
+    {
+      "jobId": "JOBSEARCH_104815",
+      "company": "Instacart",
+      "role": "Data Science PhD Intern",
+      "reason": "PhD required \u2014 not applicable",
+      "date": "2026-12-17"
+    },
+    {
+      "jobId": "JOBSEARCH_104816",
+      "company": "NVIDIA",
+      "role": "Senior Research Scientist User Simulation",
+      "reason": "Senior full-time role \u2014 not an internship",
+      "date": "2026-12-17"
+    },
+    {
+      "jobId": "JOBSEARCH_104817",
+      "company": "Dotfront LLC",
+      "role": "Business Development Intern",
+      "reason": "Sales/marketing \u2014 wrong domain",
+      "date": "2026-12-17"
     }
   ]
 }
