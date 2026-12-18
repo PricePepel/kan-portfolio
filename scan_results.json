@@ -1003,7 +1003,7 @@
   ],
   "totalDraftsToday": 0,
   "companiesScanned": 770,
-  "lastScanDate": "2026-12-17",
+  "lastScanDate": "2026-12-18",
   "failedScans": [
     {
       "company": "FullStack",
@@ -6815,6 +6815,90 @@
       "role": "Business Development Intern",
       "reason": "Sales/marketing \u2014 wrong domain",
       "date": "2026-12-17"
+    },
+    {
+      "jobId": "JOBSEARCH_104867",
+      "company": "Asymmetrica Investments AG",
+      "role": "Software Engineering Intern",
+      "reason": "Already have draft",
+      "date": "2026-12-18"
+    },
+    {
+      "jobId": "JOBSEARCH_104868",
+      "company": "Iwanciw Functional Funware",
+      "role": "CS/Coding Entrepreneur Intern",
+      "reason": "$3-5/hr, not applicable",
+      "date": "2026-12-18"
+    },
+    {
+      "jobId": "JOBSEARCH_104869",
+      "company": "Jack Henry & Associates",
+      "role": "Cybersecurity Analyst Intern",
+      "reason": "Wrong domain",
+      "date": "2026-12-18"
+    },
+    {
+      "jobId": "JOBSEARCH_104870",
+      "company": "CACI International",
+      "role": "Software Development/Engineer Intern",
+      "reason": "Already tracked; no visa sponsorship",
+      "date": "2026-12-18"
+    },
+    {
+      "jobId": "JOBSEARCH_104871",
+      "company": "Vanderlande Industries",
+      "role": "Controls Support Engineer Intern",
+      "reason": "Wrong domain",
+      "date": "2026-12-18"
+    },
+    {
+      "jobId": "JOBSEARCH_104872",
+      "company": "Instacart",
+      "role": "ML Engineer PhD Intern",
+      "reason": "PhD required",
+      "date": "2026-12-18"
+    },
+    {
+      "jobId": "JOBSEARCH_104873",
+      "company": "G-ED UP ENTERTAINMENT",
+      "role": "HTML5 Game Developer Intern",
+      "reason": "Game dev, ~$150/mo",
+      "date": "2026-12-18"
+    },
+    {
+      "jobId": "JOBSEARCH_104874",
+      "company": "Connecting Scholars",
+      "role": "UI/UX Developer Internship",
+      "reason": "$1/yr, unpaid",
+      "date": "2026-12-18"
+    },
+    {
+      "jobId": "JOBSEARCH_104875",
+      "company": "Siemens",
+      "role": "Infra & Security SWE Intern",
+      "reason": "Huntsville AL onsite",
+      "date": "2026-12-18"
+    },
+    {
+      "jobId": "JOBSEARCH_104876",
+      "company": "VT Industries",
+      "role": "Software QA Intern",
+      "reason": "Onsite Iowa",
+      "date": "2026-12-18"
+    },
+    {
+      "jobId": "JOBSEARCH_104877",
+      "company": "Robocollective.AI",
+      "role": "AI & Robotics Innovation Intern",
+      "reason": "Already drafted (104756)",
+      "date": "2026-12-18"
+    },
+    {
+      "jobId": "JOBSEARCH_104878",
+      "company": "Instacart",
+      "role": "Data Science PhD Intern",
+      "reason": "PhD required",
+      "date": "2026-12-18"
     }
   ]
 }
