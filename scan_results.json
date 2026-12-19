@@ -1003,7 +1003,7 @@
   ],
   "totalDraftsToday": 0,
   "companiesScanned": 770,
-  "lastScanDate": "2026-12-18",
+  "lastScanDate": "2026-12-19",
   "failedScans": [
     {
       "company": "FullStack",
@@ -6899,6 +6899,41 @@
       "role": "Data Science PhD Intern",
       "reason": "PhD required",
       "date": "2026-12-18"
+    },
+    {
+      "jobId": "JOBSEARCH_104928",
+      "company": "Technergetics",
+      "role": "AI/ML Engineer III",
+      "reason": "Senior, onsite NY",
+      "date": "2026-12-19"
+    },
+    {
+      "jobId": "JOBSEARCH_104929",
+      "company": "Ergometrics",
+      "role": "Senior Full-Stack Developer",
+      "reason": "Senior level",
+      "date": "2026-12-19"
+    },
+    {
+      "jobId": "JOBSEARCH_104930",
+      "company": "Capital One",
+      "role": "Staff Full-stack Engineer",
+      "reason": "Staff level, onsite VA",
+      "date": "2026-12-19"
+    },
+    {
+      "jobId": "JOBSEARCH_104931",
+      "company": "Information Technology Senior Management Forum",
+      "role": "Senior Staff Full-stack Engineer",
+      "reason": "Senior staff level",
+      "date": "2026-12-19"
+    },
+    {
+      "jobId": "JOBSEARCH_104932",
+      "company": "Virtru",
+      "role": "Staff SRE",
+      "reason": "Staff level, onsite SF",
+      "date": "2026-12-19"
     }
   ]
 }
