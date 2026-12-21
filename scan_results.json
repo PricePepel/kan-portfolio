@@ -1003,7 +1003,7 @@
   ],
   "totalDraftsToday": 0,
   "companiesScanned": 770,
-  "lastScanDate": "2026-12-20",
+  "lastScanDate": "2026-12-21",
   "failedScans": [
     {
       "company": "FullStack",
@@ -6934,6 +6934,83 @@
       "role": "Staff SRE",
       "reason": "Staff level, onsite SF",
       "date": "2026-12-19"
+    },
+    {
+      "jobId": "JOBSEARCH_105041",
+      "company": "ArgonDigital",
+      "role": "AI Developer Intern",
+      "reason": "Previously reviewed; posting dated May 2026 (stale)",
+      "date": "2026-12-21"
+    },
+    {
+      "jobId": "JOBSEARCH_105042",
+      "company": "Prosper Group Consultancy, LLC",
+      "role": "Web Developer Intern",
+      "reason": "Previously reviewed; no verified contact email",
+      "date": "2026-12-21"
+    },
+    {
+      "jobId": "JOBSEARCH_105043",
+      "company": "KickAss Refrigeration and Electric",
+      "role": "Artificial Intelligence Intern",
+      "reason": "$100/week temporary - not applicable",
+      "date": "2026-12-21"
+    },
+    {
+      "jobId": "JOBSEARCH_105044",
+      "company": "Publishers Circulation Fulfillment, Inc.",
+      "role": "IT Internship",
+      "reason": "IT helpdesk, wrong stack",
+      "date": "2026-12-21"
+    },
+    {
+      "jobId": "JOBSEARCH_105045",
+      "company": "Robocollective.AI",
+      "role": "AI & Robotics Innovation Intern",
+      "reason": "Already drafted (104756)",
+      "date": "2026-12-21"
+    },
+    {
+      "jobId": "JOBSEARCH_105046",
+      "company": "VT Industries Inc.",
+      "role": "Software QA Intern",
+      "reason": "Onsite Iowa",
+      "date": "2026-12-21"
+    },
+    {
+      "jobId": "JOBSEARCH_105047",
+      "company": "The 33rd Team",
+      "role": "Coaching & Scouting Data Intern",
+      "reason": "Sports data, part-time",
+      "date": "2026-12-21"
+    },
+    {
+      "jobId": "JOBSEARCH_105048",
+      "company": "G-ED UP ENTERTAINMENT",
+      "role": "HTML5 Game Developer Intern",
+      "reason": "Game dev, $150/mo",
+      "date": "2026-12-21"
+    },
+    {
+      "jobId": "JOBSEARCH_105049",
+      "company": "NPSS",
+      "role": "Network and SOC Intern",
+      "reason": "Wrong stack",
+      "date": "2026-12-21"
+    },
+    {
+      "jobId": "JOBSEARCH_105050",
+      "company": "youbloom",
+      "role": "Business Analyst Intern",
+      "reason": "Not software",
+      "date": "2026-12-21"
+    },
+    {
+      "jobId": "JOBSEARCH_105051",
+      "company": "Fiveonefour Labs Inc",
+      "role": "Senior Software Engineer",
+      "reason": "Senior, 2025 posting",
+      "date": "2026-12-21"
     }
   ]
 }
