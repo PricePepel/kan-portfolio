@@ -97,7 +97,7 @@
     },
     {
       "company": "Simbe Robotics",
-      "role": "Data Analytics & Data Science Intern — Spring & Summer 2027",
+      "role": "Data Analytics & Data Science Intern \u2014 Spring & Summer 2027",
       "source": "indeed",
       "jobId": "JOBSEARCH_101842",
       "url": "https://to.indeed.com/aa86l6qyphn6",
@@ -134,7 +134,7 @@
       "url": "https://to.indeed.com/aaycyxvfb7xj",
       "date": "2026-10-31",
       "draft": "applications/nexcommand-ai-engineer-intern.md",
-      "notes": "Remote, 3 months, Python/ML/AI, requires US university enrollment (Minerva ✓)"
+      "notes": "Remote, 3 months, Python/ML/AI, requires US university enrollment (Minerva \u2713)"
     },
     {
       "company": "Women and Families Ascending Association",
@@ -148,7 +148,7 @@
     },
     {
       "company": "Cotiviti",
-      "role": "Intern AI Engineer, Early-Career – LLM Context & Data Layer (Healthcare)",
+      "role": "Intern AI Engineer, Early-Career \u2013 LLM Context & Data Layer (Healthcare)",
       "source": "indeed",
       "jobId": "JOBSEARCH_102204",
       "url": "https://to.indeed.com/aarbpj9fjvn7",
@@ -247,7 +247,7 @@
     },
     {
       "company": "Zoetis",
-      "role": "AI Capabilities Intern – AI Architecture, Enablement & Tools",
+      "role": "AI Capabilities Intern \u2013 AI Architecture, Enablement & Tools",
       "source": "indeed",
       "jobId": "JOBSEARCH_102810",
       "url": "https://to.indeed.com/aaw2bmq6pmdj",
@@ -330,7 +330,7 @@
       "jobId": "JOBSEARCH_103180",
       "url": "https://to.indeed.com/aannwy4xk4tv",
       "date": "2026-11-17",
-      "notes": "Re-appeared with new ID. Requires US work authorization without sponsorship – monitor for change. Already tracked under JOBSEARCH_102935.",
+      "notes": "Re-appeared with new ID. Requires US work authorization without sponsorship \u2013 monitor for change. Already tracked under JOBSEARCH_102935.",
       "draft": "applications/talentgrid-ai-analyst-intern-summer2027.md"
     },
     {
@@ -340,7 +340,7 @@
       "jobId": "JOBSEARCH_103182",
       "url": "https://to.indeed.com/aa696pwrzws7",
       "date": "2026-11-17",
-      "notes": "NOT APPLICABLE – requires Secret clearance and US citizenship (no visa sponsorship). O'Fallon, IL.",
+      "notes": "NOT APPLICABLE \u2013 requires Secret clearance and US citizenship (no visa sponsorship). O'Fallon, IL.",
       "eligible": false,
       "draft": "applications/caci-international-operations-intern-ai-summer2027.md"
     },
@@ -362,7 +362,7 @@
       "jobId": "JOBSEARCH_103176",
       "url": "https://to.indeed.com/aayv6pnjgvp7",
       "date": "2026-11-17",
-      "notes": "NOT APPLICABLE – $1-2/hr compensation, part-time, low-quality listing.",
+      "notes": "NOT APPLICABLE \u2013 $1-2/hr compensation, part-time, low-quality listing.",
       "eligible": false,
       "draft": "applications/dream-grid-studios-software-engineer-intern.md"
     },
@@ -386,7 +386,7 @@
       "date": "2026-11-21",
       "draft": "applications/asymmetrica-investments-software-engineering-intern.md",
       "gmail_draft_id": "r8677408530456232193",
-      "notes": "Swiss fintech/AI firm — remote, Python/FastAPI/React/LLM exact match; unpaid internship",
+      "notes": "Swiss fintech/AI firm \u2014 remote, Python/FastAPI/React/LLM exact match; unpaid internship",
       "status": "gmail_draft_ready"
     },
     {
@@ -396,7 +396,7 @@
       "method": "indeed-ats",
       "ats": "indeed",
       "category": "ai-ml",
-      "details": "Remote (CONUS), $23/hr, 32hr/week, May 17–Aug 4 2027. AI Trust Framework, RAG, MCP, hallucination detection, Python/TypeScript/React. Requires US citizenship.",
+      "details": "Remote (CONUS), $23/hr, 32hr/week, May 17\u2013Aug 4 2027. AI Trust Framework, RAG, MCP, hallucination detection, Python/TypeScript/React. Requires US citizenship.",
       "priority": "B",
       "status": "web_form_apply",
       "source": "indeed_scan",
@@ -411,7 +411,7 @@
       "method": "indeed-ats",
       "ats": "indeed",
       "category": "fullstack",
-      "details": "Remote (CONUS), $23/hr, 32hr/week, May 17–Aug 4 2027. Full-stack NOAA analytics, React/Python/Node.js, AI Companion. Requires US citizenship.",
+      "details": "Remote (CONUS), $23/hr, 32hr/week, May 17\u2013Aug 4 2027. Full-stack NOAA analytics, React/Python/Node.js, AI Companion. Requires US citizenship.",
       "priority": "B",
       "status": "web_form_apply",
       "source": "indeed_scan",
@@ -433,7 +433,7 @@
     },
     {
       "company": "Spanglish Events",
-      "role": "AI & Web Development Intern (Remote or Medellín)",
+      "role": "AI & Web Development Intern (Remote or Medell\u00edn)",
       "source": "indeed",
       "jobId": "JOBSEARCH_103848",
       "url": "https://to.indeed.com/aaqxcpmr4zmt",
@@ -557,8 +557,8 @@
       "url": "https://job-boards.greenhouse.io/palantir",
       "date": "2026-12-10",
       "draft": "applications/palantir-fdse-intern-commercial.md",
-      "pay": "$73,760–$131,240/yr",
-      "notes": "Very high prestige FDSE internship — web form apply via Greenhouse. 3 days old.",
+      "pay": "$73,760\u2013$131,240/yr",
+      "notes": "Very high prestige FDSE internship \u2014 web form apply via Greenhouse. 3 days old.",
       "priority": "A+"
     },
     {
@@ -568,8 +568,8 @@
       "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
       "date": "2026-12-10",
       "draft": "applications/snorkel-ai-human-ai-systems-intern.md",
-      "pay": "$62,400–$108,360/yr",
-      "notes": "AI research internship — perfect match for samanTA human-AI interaction work. Apply via Greenhouse.",
+      "pay": "$62,400\u2013$108,360/yr",
+      "notes": "AI research internship \u2014 perfect match for samanTA human-AI interaction work. Apply via Greenhouse.",
       "priority": "A"
     },
     {
@@ -591,7 +591,7 @@
       "date": "2026-12-11",
       "draft": "applications/lockheed-martin-ai-intern.md",
       "pay": "$67,020-$77,420/year",
-      "notes": "Defense AI intern — VERIFY citizenship/clearance requirements before applying. Highest-paying role in pipeline.",
+      "notes": "Defense AI intern \u2014 VERIFY citizenship/clearance requirements before applying. Highest-paying role in pipeline.",
       "priority": "B-clearance-check"
     },
     {
@@ -614,7 +614,7 @@
       "url": "https://to.indeed.com/aath8r7qdr4h",
       "date": "2026-11-30",
       "draft": "applications/robocollective-ai-robotics-innovation-intern.md",
-      "notes": "Remote AI/robotics startup — software dev track, Python/React/LLM, unpaid flexible schedule",
+      "notes": "Remote AI/robotics startup \u2014 software dev track, Python/React/LLM, unpaid flexible schedule",
       "status": "apply_via_indeed_no_email"
     },
     {
@@ -738,7 +738,7 @@
       "company": "Axelerant",
       "email": "jobs@axelerant.com",
       "category": "saas",
-      "description": "We’re an incubator for innovative products and services created to make the world a happier place.",
+      "description": "We\u2019re an incubator for innovative products and services created to make the world a happier place.",
       "draftCreated": "2026-10-27",
       "status": "gmail_draft_ready",
       "gmailDraftId": "r6727384224068405525"
@@ -1003,7 +1003,7 @@
   ],
   "totalDraftsToday": 0,
   "companiesScanned": 770,
-  "lastScanDate": "2026-12-22",
+  "lastScanDate": "2026-12-23",
   "failedScans": [
     {
       "company": "FullStack",
@@ -2242,7 +2242,7 @@
       "date": "2026-10-24"
     },
     {
-      "company": "Health Leads’",
+      "company": "Health Leads\u2019",
       "reason": "network_policy_403",
       "date": "2026-10-25",
       "url": "https://healthleadsusa.org/about-us/careers/open-positions/"
@@ -5569,21 +5569,21 @@
       "jobId": "JOBSEARCH_103364",
       "company": "Mlewi Games",
       "role": "Game Development Intern",
-      "reason": "Unity/game dev — wrong stack",
+      "reason": "Unity/game dev \u2014 wrong stack",
       "date": "2026-11-20"
     },
     {
       "jobId": "JOBSEARCH_103365",
       "company": "Dream Grid Studios",
       "role": "Software engineer Intern",
-      "reason": "dollar1-2/hr — not applicable",
+      "reason": "dollar1-2/hr \u2014 not applicable",
       "date": "2026-11-20"
     },
     {
       "jobId": "JOBSEARCH_103366",
       "company": "youbloom",
       "role": "React Developer Intern",
-      "reason": "Re-appearance — already drafted 103300",
+      "reason": "Re-appearance \u2014 already drafted 103300",
       "date": "2026-11-20"
     },
     {
@@ -5597,7 +5597,7 @@
       "jobId": "JOBSEARCH_103368",
       "company": "Connecting Scholars",
       "role": "UI/UX Developer Internship",
-      "reason": "dollar1/year — not applicable",
+      "reason": "dollar1/year \u2014 not applicable",
       "date": "2026-11-20"
     },
     {
@@ -5611,49 +5611,49 @@
       "jobId": "JOBSEARCH_103370",
       "company": "UNIVERSAL PHOENIX GROUP LLC",
       "role": "UX/UI Game Dev (Unity) Internship",
-      "reason": "dollar1/year — not applicable",
+      "reason": "dollar1/year \u2014 not applicable",
       "date": "2026-11-20"
     },
     {
       "jobId": "JOBSEARCH_103371",
       "company": "TalentGrid",
       "role": "AI Native Analyst Intern (Summer 2027)",
-      "reason": "Already tracked — needs US work auth",
+      "reason": "Already tracked \u2014 needs US work auth",
       "date": "2026-11-20"
     },
     {
       "jobId": "JOBSEARCH_103372",
       "company": "youbloom",
       "role": "Laravel Developer Intern",
-      "reason": "PHP/Laravel — wrong stack",
+      "reason": "PHP/Laravel \u2014 wrong stack",
       "date": "2026-11-20"
     },
     {
       "jobId": "JOBSEARCH_103373",
       "company": "Dream Grid Studios",
       "role": "Software engineer Intern",
-      "reason": "dollar1-2/hr — re-appearance",
+      "reason": "dollar1-2/hr \u2014 re-appearance",
       "date": "2026-11-20"
     },
     {
       "jobId": "JOBSEARCH_103374",
       "company": "Connecting Scholars",
       "role": "UI/UX Developer Internship",
-      "reason": "dollar1/year — re-appearance",
+      "reason": "dollar1/year \u2014 re-appearance",
       "date": "2026-11-20"
     },
     {
       "jobId": "JOBSEARCH_103375",
       "company": "youbloom",
       "role": "Laravel Developer Intern",
-      "reason": "PHP/Laravel — re-appearance",
+      "reason": "PHP/Laravel \u2014 re-appearance",
       "date": "2026-11-20"
     },
     {
       "jobId": "JOBSEARCH_103376",
       "company": "Women and Families Ascending Association",
       "role": "Web Developer and Social Media Intern",
-      "reason": "Non-tech duties — not suitable",
+      "reason": "Non-tech duties \u2014 not suitable",
       "date": "2026-11-20"
     },
     {
@@ -5674,21 +5674,21 @@
       "jobId": "JOBSEARCH_103430",
       "company": "youbloom",
       "role": "Laravel Developer Intern",
-      "reason": "PHP/Laravel — wrong stack (re-appearance)",
+      "reason": "PHP/Laravel \u2014 wrong stack (re-appearance)",
       "date": "2026-11-21"
     },
     {
       "jobId": "JOBSEARCH_103431",
       "company": "Shellprop",
       "role": "SEO intern",
-      "reason": "SEO/marketing — not a software engineering role",
+      "reason": "SEO/marketing \u2014 not a software engineering role",
       "date": "2026-11-21"
     },
     {
       "jobId": "JOBSEARCH_103432",
       "company": "Women and Families Ascending Association",
       "role": "Web Developer and Social Media Intern",
-      "reason": "Already reviewed — non-tech duties not suitable",
+      "reason": "Already reviewed \u2014 non-tech duties not suitable",
       "date": "2026-11-21"
     },
     {
@@ -5709,63 +5709,63 @@
       "jobId": "JOBSEARCH_103485",
       "company": "Mlewi Games",
       "role": "Game Development Intern",
-      "reason": "Unity/game dev — wrong stack (re-appearance)",
+      "reason": "Unity/game dev \u2014 wrong stack (re-appearance)",
       "date": "2026-11-22"
     },
     {
       "jobId": "JOBSEARCH_103486",
       "company": "youbloom",
       "role": "React Developer Intern",
-      "reason": "Re-appearance — already drafted 103300",
+      "reason": "Re-appearance \u2014 already drafted 103300",
       "date": "2026-11-22"
     },
     {
       "jobId": "JOBSEARCH_103487",
       "company": "Dream Grid Studios",
       "role": "Software engineer Intern",
-      "reason": "$1-2/hr — not applicable (re-appearance)",
+      "reason": "$1-2/hr \u2014 not applicable (re-appearance)",
       "date": "2026-11-22"
     },
     {
       "jobId": "JOBSEARCH_103488",
       "company": "TalentGrid",
       "role": "AI Native Analyst Intern (Summer 2027)",
-      "reason": "Re-appearance — already tracked (103371, needs US work auth)",
+      "reason": "Re-appearance \u2014 already tracked (103371, needs US work auth)",
       "date": "2026-11-22"
     },
     {
       "jobId": "JOBSEARCH_103489",
       "company": "Iwanciw Functional Funware",
       "role": "Computer Science/Coding Entrepreneur - Paid Internship for School Credit",
-      "reason": "$3-5/hr school-credit internship — low pay, not suitable",
+      "reason": "$3-5/hr school-credit internship \u2014 low pay, not suitable",
       "date": "2026-11-22"
     },
     {
       "jobId": "JOBSEARCH_103490",
       "company": "UNIVERSAL PHOENIX GROUP LLC",
       "role": "UX/UI Game Dev (Unity) Internship",
-      "reason": "$1/year — not applicable (re-appearance)",
+      "reason": "$1/year \u2014 not applicable (re-appearance)",
       "date": "2026-11-22"
     },
     {
       "jobId": "JOBSEARCH_103491",
       "company": "youbloom",
       "role": "Laravel Developer Intern",
-      "reason": "PHP/Laravel — wrong stack (re-appearance)",
+      "reason": "PHP/Laravel \u2014 wrong stack (re-appearance)",
       "date": "2026-11-22"
     },
     {
       "jobId": "JOBSEARCH_103492",
       "company": "Scout Space",
       "role": "Embedded Firmware Engineering Intern (Summer 2027)",
-      "reason": "Washington DC only, embedded firmware — wrong location and stack",
+      "reason": "Washington DC only, embedded firmware \u2014 wrong location and stack",
       "date": "2026-11-22"
     },
     {
       "jobId": "JOBSEARCH_103493",
       "company": "Connecting Scholars",
       "role": "UI/UX Developer Internship",
-      "reason": "$1/year — not applicable (re-appearance)",
+      "reason": "$1/year \u2014 not applicable (re-appearance)",
       "date": "2026-11-22"
     },
     {
@@ -5779,7 +5779,7 @@
       "jobId": "JOBSEARCH_103495",
       "company": "Shellprop",
       "role": "SEO intern",
-      "reason": "SEO/marketing — not a software engineering role (re-appearance)",
+      "reason": "SEO/marketing \u2014 not a software engineering role (re-appearance)",
       "date": "2026-11-22"
     },
     {
@@ -5787,105 +5787,105 @@
       "company": "Asymmetrica Investments AG",
       "role": "Software Engineering Intern",
       "eligible": false,
-      "reason": "Re-appearance — already drafted (103428), unpaid"
+      "reason": "Re-appearance \u2014 already drafted (103428), unpaid"
     },
     {
       "jobId": "JOBSEARCH_103557",
       "company": "Asymmetrica Investments AG",
       "role": "Software Engineering Intern",
       "eligible": false,
-      "reason": "Re-appearance — already drafted (103428), unpaid"
+      "reason": "Re-appearance \u2014 already drafted (103428), unpaid"
     },
     {
       "jobId": "JOBSEARCH_103558",
       "company": "youbloom",
       "role": "React Developer Intern",
       "eligible": false,
-      "reason": "Re-appearance — already drafted (103300)"
+      "reason": "Re-appearance \u2014 already drafted (103300)"
     },
     {
       "jobId": "JOBSEARCH_103559",
       "company": "Mlewi Games",
       "role": "Game Development Intern",
       "eligible": false,
-      "reason": "Unity/game dev — wrong stack (re-appearance)"
+      "reason": "Unity/game dev \u2014 wrong stack (re-appearance)"
     },
     {
       "jobId": "JOBSEARCH_103560",
       "company": "TalentGrid",
       "role": "AI Native Analyst Intern (Summer 2027)",
       "eligible": false,
-      "reason": "Re-appearance — requires US work authorization"
+      "reason": "Re-appearance \u2014 requires US work authorization"
     },
     {
       "jobId": "JOBSEARCH_103561",
       "company": "Iwanciw Functional Funware",
       "role": "CS/Coding Entrepreneur - Paid Internship",
       "eligible": false,
-      "reason": "$3-5/hr school-credit internship — too low pay"
+      "reason": "$3-5/hr school-credit internship \u2014 too low pay"
     },
     {
       "jobId": "JOBSEARCH_103562",
       "company": "youbloom",
       "role": "Laravel Developer Intern",
       "eligible": false,
-      "reason": "PHP/Laravel — wrong stack (re-appearance)"
+      "reason": "PHP/Laravel \u2014 wrong stack (re-appearance)"
     },
     {
       "jobId": "JOBSEARCH_103563",
       "company": "UNIVERSAL PHOENIX GROUP LLC",
       "role": "UX/UI Game Dev (Unity) Internship",
       "eligible": false,
-      "reason": "$1/year — not applicable (re-appearance)"
+      "reason": "$1/year \u2014 not applicable (re-appearance)"
     },
     {
       "jobId": "JOBSEARCH_103564",
       "company": "ALLIANT",
       "role": "Developer Intern/Early Career",
       "eligible": false,
-      "reason": "Requires 2+ yrs DevOps experience + Bachelor's degree — not applicable for pre-university applicant"
+      "reason": "Requires 2+ yrs DevOps experience + Bachelor's degree \u2014 not applicable for pre-university applicant"
     },
     {
       "jobId": "JOBSEARCH_103565",
       "company": "Scout Space",
       "role": "Embedded Firmware Engineering Intern (Summer 2027)",
       "eligible": false,
-      "reason": "Reston VA only, embedded firmware — wrong location/stack (re-appearance)"
+      "reason": "Reston VA only, embedded firmware \u2014 wrong location/stack (re-appearance)"
     },
     {
       "jobId": "JOBSEARCH_103566",
       "company": "Connecting Scholars",
       "role": "UI/UX Developer Internship",
       "eligible": false,
-      "reason": "$1/year — not applicable (re-appearance)"
+      "reason": "$1/year \u2014 not applicable (re-appearance)"
     },
     {
       "jobId": "JOBSEARCH_103677",
       "company": "Asymmetrica Investments AG",
       "role": "Software Engineering Intern",
       "eligible": false,
-      "reason": "Already in pipeline — re-appearance"
+      "reason": "Already in pipeline \u2014 re-appearance"
     },
     {
       "jobId": "JOBSEARCH_103678",
       "company": "Vertex",
       "role": "Strategy Intern",
       "eligible": false,
-      "reason": "Strategy role — not software engineering fit"
+      "reason": "Strategy role \u2014 not software engineering fit"
     },
     {
       "jobId": "JOBSEARCH_103679",
       "company": "youbloom",
       "role": "React Developer Intern",
       "eligible": false,
-      "reason": "Already in pipeline — re-appearance"
+      "reason": "Already in pipeline \u2014 re-appearance"
     },
     {
       "jobId": "JOBSEARCH_103680",
       "company": "Pluto IT services",
       "role": "Dot Net Developer Intern",
       "eligible": false,
-      "reason": ".NET stack — not Ruslan skills (TypeScript/React/Python)"
+      "reason": ".NET stack \u2014 not Ruslan skills (TypeScript/React/Python)"
     },
     {
       "jobId": "JOBSEARCH_103728",
@@ -5919,7 +5919,7 @@
       "jobId": "JOBSEARCH_103732",
       "company": "Mlewi Games",
       "role": "Game Development Intern",
-      "reason": "Unity/game dev — wrong stack",
+      "reason": "Unity/game dev \u2014 wrong stack",
       "date": "2026-11-26"
     },
     {
@@ -5947,7 +5947,7 @@
       "jobId": "JOBSEARCH_103736",
       "company": "UNIVERSAL PHOENIX GROUP LLC",
       "role": "UX/UI Game Dev (Unity) Internship",
-      "reason": "Unity/game dev — wrong stack",
+      "reason": "Unity/game dev \u2014 wrong stack",
       "date": "2026-11-26"
     },
     {
@@ -5976,14 +5976,14 @@
       "company": "CACI International",
       "role": "Software Development Intern - Summer 2027",
       "date": "2026-11-27",
-      "notes": "Already tracked — no visa sponsorship."
+      "notes": "Already tracked \u2014 no visa sponsorship."
     },
     {
       "jobId": "JOBSEARCH_103789",
       "company": "CACI International",
       "role": "Business Systems Analyst Intern - Summer 2027",
       "date": "2026-11-27",
-      "notes": "NEW listing but ineligible — requires US work authorization, no visa sponsorship. Financial/VA govt systems, not AI/full-stack."
+      "notes": "NEW listing but ineligible \u2014 requires US work authorization, no visa sponsorship. Financial/VA govt systems, not AI/full-stack."
     },
     {
       "jobId": "JOBSEARCH_103790",
@@ -6010,14 +6010,14 @@
       "jobId": "JOBSEARCH_103842",
       "company": "Prosper Group Consultancy, LLC",
       "role": "Web Developer Intern",
-      "reason": "NJIT-only requirement, WordPress stack — not a match",
+      "reason": "NJIT-only requirement, WordPress stack \u2014 not a match",
       "date": "2026-11-28"
     },
     {
       "jobId": "JOBSEARCH_103847",
       "company": "Connecting Scholars",
       "role": "UI/UX Developer Internship",
-      "reason": "Essentially unpaid ($1/year) — skip",
+      "reason": "Essentially unpaid ($1/year) \u2014 skip",
       "date": "2026-11-28"
     },
     {
@@ -6031,35 +6031,35 @@
       "jobId": "JOBSEARCH_103845",
       "company": "youbloom",
       "role": "Laravel Developer Intern",
-      "reason": "Laravel stack — not a match",
+      "reason": "Laravel stack \u2014 not a match",
       "date": "2026-11-28"
     },
     {
       "jobId": "JOBSEARCH_103851",
       "company": "UNIVERSAL PHOENIX GROUP LLC",
       "role": "UX/UI Game Dev (Unity) Internship",
-      "reason": "Unity/game dev — wrong stack",
+      "reason": "Unity/game dev \u2014 wrong stack",
       "date": "2026-11-28"
     },
     {
       "jobId": "JOBSEARCH_103852",
       "company": "Flo Labs R&D",
       "role": "Sports Science & HealthTech Intern",
-      "reason": "Not engineering/CS — skip",
+      "reason": "Not engineering/CS \u2014 skip",
       "date": "2026-11-28"
     },
     {
       "jobId": "JOBSEARCH_103853",
       "company": "EBRC/Biogen",
       "role": "Internship at Biogen",
-      "reason": "Biotech, not remote, not CS — skip",
+      "reason": "Biotech, not remote, not CS \u2014 skip",
       "date": "2026-11-28"
     },
     {
       "jobId": "JOBSEARCH_103849",
       "company": "Iwanciw Functional Funware",
       "role": "Computer Science/Coding Entrepreneur Internship",
-      "reason": "$3-5/hr — below minimum wage — skip",
+      "reason": "$3-5/hr \u2014 below minimum wage \u2014 skip",
       "date": "2026-11-28"
     },
     {
@@ -6073,42 +6073,42 @@
       "jobId": "JOBSEARCH_103902",
       "company": "TalentGrid",
       "role": "AI Native Analyst Intern (Summer 2027)",
-      "reason": "Graduation date requirement Dec 2027 - Aug 2028; Ruslan graduates 2030 — not eligible",
+      "reason": "Graduation date requirement Dec 2027 - Aug 2028; Ruslan graduates 2030 \u2014 not eligible",
       "date": "2026-11-29"
     },
     {
       "jobId": "JOBSEARCH_103903",
       "company": "Shaw Industries",
       "role": "Information Technology Internship/Co-op Summer 2027",
-      "reason": "Not remote — Dalton, GA only",
+      "reason": "Not remote \u2014 Dalton, GA only",
       "date": "2026-11-29"
     },
     {
       "jobId": "JOBSEARCH_103904",
       "company": "DUPR",
       "role": "Social Media and Video Editing Intern",
-      "reason": "Social media/video editing — not engineering",
+      "reason": "Social media/video editing \u2014 not engineering",
       "date": "2026-11-29"
     },
     {
       "jobId": "JOBSEARCH_103905",
       "company": "SWCA Environmental Consultants",
       "role": "Environmental Planning Intern",
-      "reason": "Environmental planning — not CS/engineering",
+      "reason": "Environmental planning \u2014 not CS/engineering",
       "date": "2026-11-29"
     },
     {
       "jobId": "JOBSEARCH_103997",
       "company": "Asymmetrica Investments AG",
       "role": "Software Engineering Intern",
-      "reason": "Re-appearance — already matched/reviewed (103428, 103483, etc.)",
+      "reason": "Re-appearance \u2014 already matched/reviewed (103428, 103483, etc.)",
       "date": "2026-12-01"
     },
     {
       "jobId": "JOBSEARCH_103998",
       "company": "Asymmetrica Investments AG",
       "role": "Software Engineering Intern",
-      "reason": "Re-appearance — duplicate of 103997, same posting again",
+      "reason": "Re-appearance \u2014 duplicate of 103997, same posting again",
       "date": "2026-12-01"
     },
     {
@@ -6122,7 +6122,7 @@
       "jobId": "JOBSEARCH_104000",
       "company": "youbloom",
       "role": "React Developer Intern",
-      "reason": "Re-appearance — already reviewed multiple times",
+      "reason": "Re-appearance \u2014 already reviewed multiple times",
       "date": "2026-12-01"
     },
     {
@@ -6199,7 +6199,7 @@
       "jobId": "JOBSEARCH_104011",
       "company": "Qualcomm",
       "role": "FY27 Intern - AI Software Systems Co-op - Canada",
-      "reason": "On-site Toronto, Canada — Ruslan based in Uzbekistan starting Minerva Aug 2026",
+      "reason": "On-site Toronto, Canada \u2014 Ruslan based in Uzbekistan starting Minerva Aug 2026",
       "date": "2026-12-01"
     },
     {
@@ -6213,14 +6213,14 @@
       "jobId": "JOBSEARCH_104055",
       "company": "Asymmetrica Investments AG",
       "role": "Software Engineering Intern",
-      "reason": "Re-appearance (10+ reposts) — already in pipeline as matched",
+      "reason": "Re-appearance (10+ reposts) \u2014 already in pipeline as matched",
       "date": "2026-12-02"
     },
     {
       "jobId": "JOBSEARCH_104056",
       "company": "Flo Labs R&D",
       "role": "Sports Science & HealthTech Intern",
-      "reason": "Stack mismatch — sports science role, not software engineering",
+      "reason": "Stack mismatch \u2014 sports science role, not software engineering",
       "date": "2026-12-02"
     },
     {
@@ -6270,7 +6270,7 @@
       "company": "EBRC",
       "role": "Internship at Biogen",
       "decision": "skip",
-      "reason": "Same Biogen biotech internship as JOBSEARCH_103853 — not CS/engineering (re-appearance)",
+      "reason": "Same Biogen biotech internship as JOBSEARCH_103853 \u2014 not CS/engineering (re-appearance)",
       "date": "2026-12-05"
     },
     {
@@ -6278,7 +6278,7 @@
       "company": "Asymmetrica Investments AG",
       "role": "Software Engineering Intern",
       "decision": "skip",
-      "reason": "Duplicate listing — already in matched pipeline (JOBSEARCH_103428, 10+ reposts)",
+      "reason": "Duplicate listing \u2014 already in matched pipeline (JOBSEARCH_103428, 10+ reposts)",
       "date": "2026-12-05"
     },
     {
@@ -6286,7 +6286,7 @@
       "company": "Thrivent",
       "role": "Associate Software Engineer - Junior Intern Summer 2027",
       "decision": "skip",
-      "reason": "Re-appearance — requires US work auth/no sponsorship, Brainerd MN on-site (reviewed 103999, 104012, 104099)",
+      "reason": "Re-appearance \u2014 requires US work auth/no sponsorship, Brainerd MN on-site (reviewed 103999, 104012, 104099)",
       "date": "2026-12-05"
     },
     {
@@ -6294,7 +6294,7 @@
       "company": "DLH",
       "role": "AI & Technology Support Intern (Job 1552)",
       "decision": "skip",
-      "reason": "Federal contractor supporting national security programs — effectively requires US work authorization; Silver Spring MD (despite #LI-REMOTE tag). No explicit citizenship requirement stated but federal context makes it unsuitable.",
+      "reason": "Federal contractor supporting national security programs \u2014 effectively requires US work authorization; Silver Spring MD (despite #LI-REMOTE tag). No explicit citizenship requirement stated but federal context makes it unsuitable.",
       "date": "2026-12-05"
     },
     {
@@ -6302,7 +6302,7 @@
       "company": "Parsons",
       "role": "Computer Engineering - Intern (Spring 2027)",
       "decision": "skip",
-      "reason": "Explicitly requires US Citizenship + ability to obtain DoD security clearance — military targeting/defense system (J-TES). Not eligible.",
+      "reason": "Explicitly requires US Citizenship + ability to obtain DoD security clearance \u2014 military targeting/defense system (J-TES). Not eligible.",
       "date": "2026-12-05"
     },
     {
@@ -6310,7 +6310,7 @@
       "company": "Carlisle Construction Materials",
       "role": "Marketing Intern - AI Content Strategy/Operations",
       "decision": "skip",
-      "reason": "Marketing/content role, not software engineering — Carlisle PA on-site",
+      "reason": "Marketing/content role, not software engineering \u2014 Carlisle PA on-site",
       "date": "2026-12-05"
     },
     {
@@ -6318,7 +6318,7 @@
       "company": "EBRC",
       "role": "Internship at Biogen",
       "decision": "skip",
-      "reason": "Duplicate of JOBSEARCH_104197 / 103853 — biotech, not CS",
+      "reason": "Duplicate of JOBSEARCH_104197 / 103853 \u2014 biotech, not CS",
       "date": "2026-12-05"
     },
     {
@@ -6326,7 +6326,7 @@
       "company": "Thrivent",
       "role": "Associate Software Engineer - Junior Intern Summer 2027",
       "decision": "skip",
-      "reason": "Duplicate of JOBSEARCH_104199 — already reviewed (103999, 104012, etc.)",
+      "reason": "Duplicate of JOBSEARCH_104199 \u2014 already reviewed (103999, 104012, etc.)",
       "date": "2026-12-05"
     },
     {
@@ -6334,7 +6334,7 @@
       "company": "Parsons",
       "role": "Computer Engineering - Intern (Spring 2027)",
       "decision": "skip",
-      "reason": "Duplicate of JOBSEARCH_104201 — requires US citizenship + DoD clearance",
+      "reason": "Duplicate of JOBSEARCH_104201 \u2014 requires US citizenship + DoD clearance",
       "date": "2026-12-05"
     },
     {
@@ -6342,7 +6342,7 @@
       "company": "Flo Labs R&D",
       "role": "Sports Science & HealthTech Intern",
       "decision": "skip",
-      "reason": "Re-appearance — sports science, not software engineering (reviewed 103852, 104056)",
+      "reason": "Re-appearance \u2014 sports science, not software engineering (reviewed 103852, 104056)",
       "date": "2026-12-05"
     },
     {
@@ -6350,7 +6350,7 @@
       "company": "EBRC",
       "role": "Internship at Biogen",
       "decision": "skip",
-      "reason": "Duplicate of JOBSEARCH_104197/104203 — biotech, not CS",
+      "reason": "Duplicate of JOBSEARCH_104197/104203 \u2014 biotech, not CS",
       "date": "2026-12-05"
     },
     {
@@ -6358,7 +6358,7 @@
       "company": "Asymmetrica Investments AG",
       "role": "Software Engineering Intern",
       "decision": "skip",
-      "reason": "Duplicate — already in matched pipeline (JOBSEARCH_103428, 15+ reposts)",
+      "reason": "Duplicate \u2014 already in matched pipeline (JOBSEARCH_103428, 15+ reposts)",
       "date": "2026-12-07"
     },
     {
@@ -6366,7 +6366,7 @@
       "company": "EBRC",
       "role": "Internship at Biogen",
       "decision": "skip",
-      "reason": "Biotech/bioinformatics internship — not CS/software engineering (Emeryville CA on-site)",
+      "reason": "Biotech/bioinformatics internship \u2014 not CS/software engineering (Emeryville CA on-site)",
       "date": "2026-12-07"
     },
     {
@@ -6374,7 +6374,7 @@
       "company": "Datacor",
       "role": "Summer 2027 Technical Internship Program",
       "decision": "match",
-      "reason": "Remote, Greenhouse ATS, Summer 2027 timing, ERP software with React/TS frontend — added to matched",
+      "reason": "Remote, Greenhouse ATS, Summer 2027 timing, ERP software with React/TS frontend \u2014 added to matched",
       "date": "2026-12-08",
       "source": "ziprecruiter"
     },
@@ -6383,7 +6383,7 @@
       "company": "Chainguard",
       "role": "General Internship Application",
       "decision": "match",
-      "reason": "Remote, Greenhouse, well-funded security startup, general internship pool — added to matched",
+      "reason": "Remote, Greenhouse, well-funded security startup, general internship pool \u2014 added to matched",
       "date": "2026-12-08",
       "source": "ziprecruiter"
     },
@@ -6392,7 +6392,7 @@
       "company": "ShopBack",
       "role": "Software Engineer Intern",
       "decision": "match",
-      "reason": "Remote (SF-based), $44k-$61.5k, e-commerce SWE intern, React/payments alignment — added to matched",
+      "reason": "Remote (SF-based), $44k-$61.5k, e-commerce SWE intern, React/payments alignment \u2014 added to matched",
       "date": "2026-12-08",
       "source": "ziprecruiter"
     },
@@ -6410,7 +6410,7 @@
       "company": "Binary App Dev",
       "role": "Internship: Full-Stack Developer",
       "decision": "skip",
-      "reason": "Suspicious $120k-$167k intern salary, unknown company, Trakstar ATS — likely unreliable listing",
+      "reason": "Suspicious $120k-$167k intern salary, unknown company, Trakstar ATS \u2014 likely unreliable listing",
       "date": "2026-12-08",
       "source": "ziprecruiter"
     },
@@ -6570,7 +6570,7 @@
       "date": "2026-12-14",
       "source": "indeed",
       "decision": "skip",
-      "reason": "Duplicate listing — already in matched pipeline (JOBSEARCH_103428, 15+ reposts)"
+      "reason": "Duplicate listing \u2014 already in matched pipeline (JOBSEARCH_103428, 15+ reposts)"
     },
     {
       "jobId": "ZR_GQN-s-qcF5NdxIP6TlQFSg",
@@ -6579,7 +6579,7 @@
       "date": "2026-12-14",
       "source": "ziprecruiter",
       "decision": "skip",
-      "reason": "Customer experience, not software engineering — Greenhouse ATS, 2 days old but wrong role type"
+      "reason": "Customer experience, not software engineering \u2014 Greenhouse ATS, 2 days old but wrong role type"
     },
     {
       "jobId": "ZR_hwtXjI_37rlCoo_J1_s67w",
@@ -6588,7 +6588,7 @@
       "date": "2026-12-14",
       "source": "ziprecruiter",
       "decision": "skip",
-      "reason": "Pharmaceutical/biotech data management — not engineering"
+      "reason": "Pharmaceutical/biotech data management \u2014 not engineering"
     },
     {
       "jobId": "ZR_SJRNX7CDjjYGXL8xEOnoaw",
@@ -6597,7 +6597,7 @@
       "date": "2026-12-14",
       "source": "ziprecruiter",
       "decision": "skip",
-      "reason": "Compliance/political organization — not software engineering"
+      "reason": "Compliance/political organization \u2014 not software engineering"
     },
     {
       "jobId": "ZR_libsT9BPm_Ef_57mvCo-TA",
@@ -6606,7 +6606,7 @@
       "date": "2026-12-14",
       "source": "ziprecruiter",
       "decision": "skip",
-      "reason": "Content and community management, not engineering — Northville MI"
+      "reason": "Content and community management, not engineering \u2014 Northville MI"
     },
     {
       "jobId": "ZR_Napv7s9DVOc65yk-rQ9QsA",
@@ -6624,7 +6624,7 @@
       "date": "2026-12-14",
       "source": "ziprecruiter",
       "decision": "skip",
-      "reason": "Manufacturing/mechanical engineering — wrong field"
+      "reason": "Manufacturing/mechanical engineering \u2014 wrong field"
     },
     {
       "jobId": "ZR_WRnzAW3J3XXGmshaHkQGDw",
@@ -6633,7 +6633,7 @@
       "date": "2026-12-14",
       "source": "ziprecruiter",
       "decision": "skip",
-      "reason": "Recruiting/business support — not software engineering"
+      "reason": "Recruiting/business support \u2014 not software engineering"
     },
     {
       "jobId": "ZR_u_E-KV4rp6edifTGMxB4Xw",
@@ -6642,7 +6642,7 @@
       "date": "2026-12-14",
       "source": "ziprecruiter",
       "decision": "skip",
-      "reason": "Solutions consulting/enablement — not engineering focus"
+      "reason": "Solutions consulting/enablement \u2014 not engineering focus"
     },
     {
       "jobId": "INDEED_104708_DEC15",
@@ -6651,7 +6651,7 @@
       "date": "2026-12-15",
       "source": "indeed",
       "decision": "skip",
-      "reason": "15+ reposts of same listing — already tracked in pipeline from previous scans"
+      "reason": "15+ reposts of same listing \u2014 already tracked in pipeline from previous scans"
     },
     {
       "jobId": "ZR_Yefi86Q7ULsoXuNNggOGNA",
@@ -6660,7 +6660,7 @@
       "date": "2026-12-15",
       "source": "ziprecruiter",
       "decision": "skip",
-      "reason": "Neuroscience/bioinformatics research — not full-stack SWE. Seattle WA remote-optional."
+      "reason": "Neuroscience/bioinformatics research \u2014 not full-stack SWE. Seattle WA remote-optional."
     },
     {
       "jobId": "ZR_YAL-49tmqTG7kQgmj6tYxA",
@@ -6669,7 +6669,7 @@
       "date": "2026-12-15",
       "source": "ziprecruiter",
       "decision": "skip",
-      "reason": "Pharma/biotech data science with SAS/R — not SWE or AI-product focus"
+      "reason": "Pharma/biotech data science with SAS/R \u2014 not SWE or AI-product focus"
     },
     {
       "jobId": "ZR_SKBnI2MEEFFSaVGBKDDDlA",
@@ -6678,55 +6678,55 @@
       "date": "2026-12-15",
       "source": "ziprecruiter",
       "decision": "skip",
-      "reason": "Cybersecurity/embedded systems focus — not aligned with React/Next.js/AI-product stack"
+      "reason": "Cybersecurity/embedded systems focus \u2014 not aligned with React/Next.js/AI-product stack"
     },
     {
       "jobId": "JOBSEARCH_104754",
       "company": "Asymmetrica Investments AG",
       "role": "Software Engineering Intern",
-      "reason": "Repost of JOBSEARCH_103428 — draft already exists",
+      "reason": "Repost of JOBSEARCH_103428 \u2014 draft already exists",
       "date": "2026-12-16"
     },
     {
       "jobId": "JOBSEARCH_104755",
       "company": "Asymmetrica Investments AG",
       "role": "Software Engineering Intern",
-      "reason": "Duplicate repost of Asymmetrica — skip",
+      "reason": "Duplicate repost of Asymmetrica \u2014 skip",
       "date": "2026-12-16"
     },
     {
       "jobId": "JOBSEARCH_104756",
       "company": "Robocollective.AI",
       "role": "AI & Robotics Innovation Intern",
-      "reason": "DRAFTED — remote AI/robotics, software dev track, Python/React/LLM skills match",
+      "reason": "DRAFTED \u2014 remote AI/robotics, software dev track, Python/React/LLM skills match",
       "date": "2026-12-16"
     },
     {
       "jobId": "JOBSEARCH_104757",
       "company": "Instacart",
       "role": "Machine Learning Engineer PhD Intern",
-      "reason": "PhD required — not applicable",
+      "reason": "PhD required \u2014 not applicable",
       "date": "2026-12-16"
     },
     {
       "jobId": "JOBSEARCH_104758",
       "company": "Instacart",
       "role": "Machine Learning PhD Intern Economics",
-      "reason": "PhD required — not applicable",
+      "reason": "PhD required \u2014 not applicable",
       "date": "2026-12-16"
     },
     {
       "jobId": "JOBSEARCH_104759",
       "company": "Flo Labs R&D",
       "role": "Sports Science & HealthTech Intern",
-      "reason": "Sports science domain — wrong stack",
+      "reason": "Sports science domain \u2014 wrong stack",
       "date": "2026-12-16"
     },
     {
       "jobId": "JOBSEARCH_104760",
       "company": "EBRC (Biogen)",
       "role": "Internship at Biogen",
-      "reason": "Biotech/pharma — not relevant",
+      "reason": "Biotech/pharma \u2014 not relevant",
       "date": "2026-12-16"
     },
     {
@@ -6754,7 +6754,7 @@
       "jobId": "JOBSEARCH_104809",
       "company": "Instacart",
       "role": "Machine Learning Engineer PhD Intern",
-      "reason": "PhD required — not applicable",
+      "reason": "PhD required \u2014 not applicable",
       "date": "2026-12-17"
     },
     {
@@ -6768,14 +6768,14 @@
       "jobId": "JOBSEARCH_104811",
       "company": "Instacart",
       "role": "Machine Learning PhD Intern Economics",
-      "reason": "PhD required — not applicable",
+      "reason": "PhD required \u2014 not applicable",
       "date": "2026-12-17"
     },
     {
       "jobId": "JOBSEARCH_104812",
       "company": "Aevius Labs",
       "role": "Research Intern Applied Clinical Intelligence",
-      "reason": "DRAFTED — Python ML research, $50-100/hr",
+      "reason": "DRAFTED \u2014 Python ML research, $50-100/hr",
       "date": "2026-12-17",
       "status": "drafted",
       "draft": "applications/aevius-labs-research-intern-applied-clinical-intelligence.md",
@@ -6785,35 +6785,35 @@
       "jobId": "JOBSEARCH_104813",
       "company": "Flo Labs R&D",
       "role": "Sports Science & HealthTech Intern",
-      "reason": "Already reviewed — wrong domain",
+      "reason": "Already reviewed \u2014 wrong domain",
       "date": "2026-12-17"
     },
     {
       "jobId": "JOBSEARCH_104814",
       "company": "EBRC (Biogen)",
       "role": "Internship at Biogen",
-      "reason": "Already reviewed — biotech/pharma",
+      "reason": "Already reviewed \u2014 biotech/pharma",
       "date": "2026-12-17"
     },
     {
       "jobId": "JOBSEARCH_104815",
       "company": "Instacart",
       "role": "Data Science PhD Intern",
-      "reason": "PhD required — not applicable",
+      "reason": "PhD required \u2014 not applicable",
       "date": "2026-12-17"
     },
     {
       "jobId": "JOBSEARCH_104816",
       "company": "NVIDIA",
       "role": "Senior Research Scientist User Simulation",
-      "reason": "Senior full-time role — not an internship",
+      "reason": "Senior full-time role \u2014 not an internship",
       "date": "2026-12-17"
     },
     {
       "jobId": "JOBSEARCH_104817",
       "company": "Dotfront LLC",
       "role": "Business Development Intern",
-      "reason": "Sales/marketing — wrong domain",
+      "reason": "Sales/marketing \u2014 wrong domain",
       "date": "2026-12-17"
     },
     {
