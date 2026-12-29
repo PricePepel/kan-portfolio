@@ -1003,7 +1003,7 @@
   ],
   "totalDraftsToday": 0,
   "companiesScanned": 770,
-  "lastScanDate": "2026-12-28",
+  "lastScanDate": "2026-12-29",
   "failedScans": [
     {
       "company": "FullStack",
@@ -7011,6 +7011,41 @@
       "role": "Senior Software Engineer",
       "reason": "Senior, 2025 posting",
       "date": "2026-12-21"
+    },
+    {
+      "jobId": "JOBSEARCH_105458",
+      "company": "G-ED UP Entertainment",
+      "role": "HTML5 Game Developer Intern",
+      "reason": "Not stack match, part-time",
+      "date": "2026-12-29"
+    },
+    {
+      "jobId": "JOBSEARCH_105460",
+      "company": "Robocollective.AI",
+      "role": "AI & Robotics Innovation Intern",
+      "reason": "Generic multi-track program, no pay, vague; low fit",
+      "date": "2026-12-29"
+    },
+    {
+      "jobId": "JOBSEARCH_105466",
+      "company": "mo partners",
+      "role": "Graphic Design and UI/UX internship",
+      "reason": "Not software",
+      "date": "2026-12-29"
+    },
+    {
+      "jobId": "JOBSEARCH_105467",
+      "company": "NPSS",
+      "role": "Network and SOC Intern 1",
+      "reason": "Wrong stack",
+      "date": "2026-12-29"
+    },
+    {
+      "jobId": "JOBSEARCH_105459",
+      "company": "VT Industries",
+      "role": "Software QA Intern",
+      "reason": "On-site Iowa, QA",
+      "date": "2026-12-29"
     }
   ]
 }
