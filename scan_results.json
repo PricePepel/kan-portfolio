@@ -1003,7 +1003,7 @@
   ],
   "totalDraftsToday": 0,
   "companiesScanned": 770,
-  "lastScanDate": "2026-12-31",
+  "lastScanDate": "2027-01-01",
   "failedScans": [
     {
       "company": "FullStack",
@@ -7046,6 +7046,27 @@
       "role": "Software QA Intern",
       "reason": "On-site Iowa, QA",
       "date": "2026-12-29"
+    },
+    {
+      "jobId": "JOBSEARCH_105606",
+      "company": "Flo Labs R&D",
+      "role": "Sports Science & HealthTech Intern",
+      "reason": "Not a software/AI role",
+      "date": "2027-01-01"
+    },
+    {
+      "jobId": "JOBSEARCH_105607",
+      "company": "Ergometrics",
+      "role": "Senior Full-Stack Developer",
+      "reason": "Senior, $135k+ - not intern/junior",
+      "date": "2027-01-01"
+    },
+    {
+      "jobId": "JOBSEARCH_105608",
+      "company": "GEICO",
+      "role": "Senior Software Engineer - .NET",
+      "reason": "Senior, on-site hybrid MD",
+      "date": "2027-01-01"
     }
   ]
 }
